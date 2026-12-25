@@ -1,0 +1,2370 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>יפן + תאילנד / וייטנאם 2027 — תוכנית הטיול המלאה</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700;800&family=Heebo:wght@300;400;500;700;900&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #FAF8F5;
+      --surface: #FFFFFF;
+      --surface-alt: #F3EFE9;
+      --ink: #141B2D;
+      --ink-muted: #525C73;
+      --border: #E5DFD5;
+      --torii: #D93829;
+      --torii-soft: #FDECEB;
+      --indigo: #1E3A5F;
+      --indigo-soft: #EBF1F8;
+      --matcha: #2D6A4F;
+      --matcha-soft: #E8F5EE;
+      --ocean: #0E8A9E;
+      --ocean-soft: #E6F6F9;
+      --vietnam: #B8332A;
+      --vietnam-soft: #FCECEB;
+      --vietnam-jade: #1B7A5C;
+      --vietnam-jade-soft: #E5F6F0;
+      --gold: #C88A1E;
+      --gold-soft: #FDF5E6;
+      --shadow-sm: 0 2px 8px rgba(20, 27, 45, 0.05);
+      --shadow-md: 0 10px 30px rgba(20, 27, 45, 0.08);
+      --shadow-lg: 0 20px 50px rgba(20, 27, 45, 0.12);
+      --radius: 18px;
+      --radius-sm: 12px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Heebo', 'Assistant', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Sticky Top Navigation */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(250, 248, 245, 0.9);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-inner {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 12px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 900;
+      font-size: 1.02rem;
+      color: var(--ink);
+      text-decoration: none;
+      white-space: nowrap;
+    }
+    .brand-dot {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: var(--torii);
+      box-shadow: 0 0 0 4px var(--torii-soft);
+      display: inline-block;
+    }
+    .nav-links {
+      display: flex;
+      gap: 4px;
+      overflow-x: auto;
+      scrollbar-width: none;
+      padding: 2px 0;
+    }
+    .nav-links::-webkit-scrollbar { display: none; }
+    .nav-links a {
+      text-decoration: none;
+      color: var(--ink-muted);
+      font-weight: 500;
+      font-size: 0.88rem;
+      padding: 6px 11px;
+      border-radius: 999px;
+      white-space: nowrap;
+      transition: all 0.2s;
+    }
+    .nav-links a:hover {
+      background: var(--surface-alt);
+      color: var(--ink);
+    }
+    .share-btn {
+      background: var(--ink);
+      color: #fff;
+      border: none;
+      padding: 8px 16px;
+      border-radius: 999px;
+      font-family: inherit;
+      font-weight: 600;
+      font-size: 0.85rem;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      white-space: nowrap;
+      transition: transform 0.15s, background 0.2s;
+    }
+    .share-btn:hover { background: var(--torii); transform: translateY(-1px); }
+
+    /* Hero */
+    .hero {
+      position: relative;
+      overflow: hidden;
+      background: linear-gradient(135deg, #141B2D 0%, #1E3A5F 50%, #114B5F 100%);
+      color: #fff;
+      padding: 68px 20px 60px;
+    }
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(circle at 18% 22%, rgba(217, 56, 41, 0.34), transparent 42%),
+        radial-gradient(circle at 82% 78%, rgba(27, 122, 92, 0.34), transparent 45%);
+      pointer-events: none;
+    }
+    .hero-inner {
+      position: relative;
+      max-width: 1180px;
+      margin: 0 auto;
+    }
+    .hero-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      padding: 6px 16px;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      font-weight: 500;
+      margin-bottom: 18px;
+      backdrop-filter: blur(8px);
+    }
+    .hero h1 {
+      font-size: clamp(2rem, 4.8vw, 3.45rem);
+      font-weight: 900;
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+      margin-bottom: 14px;
+    }
+    .hero h1 span {
+      background: linear-gradient(90deg, #FF7B6B, #FFD166, #6EE7B7);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .hero-sub {
+      font-size: clamp(1rem, 2vw, 1.18rem);
+      color: rgba(255, 255, 255, 0.86);
+      max-width: 760px;
+      margin-bottom: 24px;
+      font-weight: 300;
+    }
+    .hero-cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 28px;
+    }
+    .hero-track-btn {
+      border: 1px solid rgba(255,255,255,0.28);
+      background: rgba(255,255,255,0.12);
+      color: #fff;
+      padding: 11px 20px;
+      border-radius: 14px;
+      font-family: inherit;
+      font-weight: 800;
+      font-size: 0.96rem;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      backdrop-filter: blur(8px);
+      transition: all 0.2s;
+      text-decoration: none;
+    }
+    .hero-track-btn:hover { background: rgba(255,255,255,0.24); transform: translateY(-2px); }
+    .hero-track-btn.th { background: rgba(14, 138, 158, 0.85); border-color: #6EE7E7; }
+    .hero-track-btn.vn { background: rgba(27, 122, 92, 0.85); border-color: #6EE7B7; }
+
+    .hero-stats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(185px, 1fr));
+      gap: 14px;
+    }
+    .stat-card {
+      background: rgba(255, 255, 255, 0.09);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: var(--radius-sm);
+      padding: 15px 18px;
+      backdrop-filter: blur(8px);
+    }
+    .stat-val {
+      font-size: 1.45rem;
+      font-weight: 900;
+      line-height: 1.2;
+      margin-bottom: 4px;
+    }
+    .stat-lbl {
+      font-size: 0.84rem;
+      color: rgba(255, 255, 255, 0.78);
+    }
+
+    /* Main Container & Sections */
+    .container {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+    section {
+      padding: 60px 0 22px;
+    }
+    .section-header {
+      margin-bottom: 26px;
+    }
+    .section-eyebrow {
+      display: inline-block;
+      font-size: 0.8rem;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      color: var(--torii);
+      background: var(--torii-soft);
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+    .section-eyebrow.vn {
+      color: var(--vietnam-jade);
+      background: var(--vietnam-jade-soft);
+    }
+    .section-title {
+      font-size: clamp(1.55rem, 3.2vw, 2.2rem);
+      font-weight: 900;
+      color: var(--ink);
+      line-height: 1.25;
+      margin-bottom: 8px;
+    }
+    .section-desc {
+      color: var(--ink-muted);
+      font-size: 1.01rem;
+      max-width: 780px;
+    }
+
+    /* Visual Route Ribbons */
+    .route-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .route-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px 24px;
+      box-shadow: var(--shadow-sm);
+    }
+    .route-card.vn-card {
+      border-right: 5px solid var(--vietnam-jade);
+    }
+    .route-card.th-card {
+      border-right: 5px solid var(--ocean);
+    }
+    .route-flow {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 9px;
+      margin-top: 12px;
+    }
+    .route-node {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      padding: 8px 13px;
+      border-radius: 12px;
+      cursor: pointer;
+      transition: all 0.2s;
+      text-decoration: none;
+      color: var(--ink);
+      font-size: 0.92rem;
+    }
+    .route-node:hover {
+      transform: translateY(-2px);
+      border-color: var(--torii);
+      box-shadow: var(--shadow-sm);
+    }
+    .route-node .rn-days {
+      font-size: 0.76rem;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: #fff;
+      color: var(--indigo);
+    }
+    .route-node.jp-south { background: var(--matcha-soft); border-color: #B7DEC8; }
+    .route-node.thailand { background: var(--ocean-soft); border-color: #B3E2EA; }
+    .route-node.vietnam { background: var(--vietnam-jade-soft); border-color: #A6DFCA; }
+    .route-node.flight-end { background: var(--indigo-soft); border-color: #C4D6EB; }
+    .route-arrow {
+      color: var(--ink-muted);
+      font-weight: 700;
+      font-size: 0.88rem;
+    }
+
+    /* Cards & Grids */
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 20px;
+    }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .card:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-md);
+    }
+
+    /* Big 3 Cities */
+    .city-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+    .city-name { font-size: 1.35rem; font-weight: 900; }
+    .city-jp { font-size: 0.85rem; color: var(--ink-muted); font-weight: 500; }
+    .days-badge {
+      background: var(--torii);
+      color: #fff;
+      font-weight: 800;
+      font-size: 0.9rem;
+      padding: 6px 12px;
+      border-radius: 10px;
+      white-space: nowrap;
+    }
+    .days-badge.kyoto { background: var(--indigo); }
+    .days-badge.osaka { background: var(--gold); }
+    .city-list {
+      list-style: none;
+      margin-top: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .city-list li {
+      font-size: 0.94rem;
+      padding-right: 18px;
+      position: relative;
+      color: var(--ink);
+    }
+    .city-list li::before {
+      content: "•";
+      position: absolute;
+      right: 0;
+      color: var(--torii);
+      font-weight: 900;
+    }
+    .footnote-box {
+      margin-top: 18px;
+      background: var(--surface-alt);
+      border-right: 4px solid var(--indigo);
+      padding: 14px 18px;
+      border-radius: 10px;
+      font-size: 0.92rem;
+      color: var(--ink-muted);
+    }
+
+    /* Rare Gems / Vietnam Showcase Grids */
+    .rare-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+      gap: 20px;
+    }
+    .rare-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      box-shadow: var(--shadow-sm);
+      position: relative;
+      overflow: hidden;
+    }
+    .rare-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      right: 0;
+      left: 0;
+      height: 5px;
+      background: linear-gradient(90deg, var(--matcha), var(--ocean));
+    }
+    .rare-card.vn-highlight::before {
+      background: linear-gradient(90deg, #B8332A, #EAB308, #1B7A5C);
+    }
+    .rare-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .rarity-tag {
+      font-size: 0.76rem;
+      font-weight: 800;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--matcha-soft);
+      color: var(--matcha);
+    }
+    .rarity-tag.ultra { background: var(--torii-soft); color: var(--torii); }
+    .rarity-tag.ocean { background: var(--ocean-soft); color: var(--ocean); }
+    .rarity-tag.vn { background: var(--vietnam-jade-soft); color: var(--vietnam-jade); }
+    .rarity-tag.gold { background: var(--gold-soft); color: #9A6700; }
+    .rare-title { font-size: 1.18rem; font-weight: 800; color: var(--ink); }
+    .rare-loc { font-size: 0.84rem; color: var(--ink-muted); }
+    .rare-desc { font-size: 0.94rem; color: var(--ink-muted); }
+    .rare-must {
+      margin-top: auto;
+      padding-top: 10px;
+      border-top: 1px dashed var(--border);
+      font-size: 0.88rem;
+      color: var(--ink);
+    }
+
+    /* Thailand vs Vietnam Comparison */
+    .vs-card {
+      background: var(--surface);
+      border: 2px solid var(--border);
+      border-radius: var(--radius);
+      padding: 26px;
+      position: relative;
+    }
+    .vs-card.winner {
+      border-color: var(--ocean);
+      box-shadow: 0 12px 35px rgba(14, 138, 158, 0.11);
+    }
+    .vs-card.vn-box {
+      border-color: var(--vietnam-jade);
+      box-shadow: 0 12px 35px rgba(27, 122, 92, 0.10);
+    }
+    .winner-ribbon {
+      display: inline-block;
+      background: var(--ocean);
+      color: #fff;
+      font-size: 0.8rem;
+      font-weight: 800;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+    .winner-ribbon.vn { background: var(--vietnam-jade); }
+    .vs-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-top: 14px;
+    }
+    .vs-list li {
+      font-size: 0.94rem;
+      display: flex;
+      gap: 10px;
+      align-items: flex-start;
+    }
+    .weather-alert {
+      margin-top: 18px;
+      background: var(--gold-soft);
+      border: 1px solid #EED49B;
+      border-radius: var(--radius-sm);
+      padding: 16px 20px;
+      font-size: 0.94rem;
+    }
+    .weather-alert.vn-gold {
+      background: linear-gradient(135deg, #FDF7E7, #EAF7F1);
+      border-color: #A6DFCA;
+    }
+
+    /* Country Mode Switcher for Flights */
+    .country-switch {
+      display: inline-flex;
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      padding: 5px;
+      border-radius: 16px;
+      gap: 6px;
+      margin-bottom: 18px;
+      flex-wrap: wrap;
+    }
+    .country-btn {
+      border: none;
+      background: transparent;
+      color: var(--ink-muted);
+      font-family: inherit;
+      font-weight: 800;
+      font-size: 0.96rem;
+      padding: 10px 20px;
+      border-radius: 12px;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    .country-btn.active-th {
+      background: var(--ocean);
+      color: #fff;
+      box-shadow: var(--shadow-sm);
+    }
+    .country-btn.active-vn {
+      background: var(--vietnam-jade);
+      color: #fff;
+      box-shadow: var(--shadow-sm);
+    }
+
+    /* Flight Deals Section */
+    .deal-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 22px;
+    }
+    .deal-tab {
+      background: var(--surface);
+      border: 2px solid var(--border);
+      border-radius: 14px;
+      padding: 12px 18px;
+      cursor: pointer;
+      font-family: inherit;
+      text-align: right;
+      transition: all 0.2s;
+      flex: 1;
+      min-width: 220px;
+    }
+    .deal-tab:hover { border-color: var(--indigo); }
+    .deal-tab.active {
+      border-color: var(--torii);
+      background: var(--torii-soft);
+      box-shadow: var(--shadow-sm);
+    }
+    .deal-tab.active.vn-active {
+      border-color: var(--vietnam-jade);
+      background: var(--vietnam-jade-soft);
+    }
+    .deal-tab-title {
+      font-weight: 800;
+      font-size: 0.98rem;
+      color: var(--ink);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+    }
+    .deal-tab-price {
+      font-weight: 900;
+      color: var(--torii);
+      font-size: 1.06rem;
+    }
+    .deal-tab.vn-active .deal-tab-price { color: var(--vietnam-jade); }
+    .deal-tab-sub {
+      font-size: 0.83rem;
+      color: var(--ink-muted);
+      margin-top: 3px;
+    }
+
+    .boarding-wrap {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 18px;
+    }
+    .ticket {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+    }
+    .ticket-top {
+      background: var(--indigo);
+      color: #fff;
+      padding: 13px 18px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.85rem;
+      font-weight: 700;
+    }
+    .ticket-top.mid { background: var(--ocean); }
+    .ticket-top.mid-vn { background: #B8332A; }
+    .ticket-top.ret { background: var(--matcha); }
+    .ticket-top.ret-vn { background: var(--vietnam-jade); }
+    .ticket-body { padding: 20px; }
+    .flight-route {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin: 10px 0 14px;
+      direction: ltr;
+    }
+    .airport-code {
+      font-size: 1.65rem;
+      font-weight: 900;
+      color: var(--ink);
+      line-height: 1;
+    }
+    .airport-time {
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--torii);
+      margin-top: 4px;
+    }
+    .airport-city { font-size: 0.77rem; color: var(--ink-muted); }
+    .flight-line {
+      flex: 1;
+      text-align: center;
+      font-size: 0.78rem;
+      color: var(--ink-muted);
+      padding-bottom: 8px;
+      border-bottom: 2px dashed var(--border);
+    }
+    .direct-badge {
+      display: inline-block;
+      background: var(--matcha-soft);
+      color: var(--matcha);
+      font-size: 0.75rem;
+      font-weight: 800;
+      padding: 2px 9px;
+      border-radius: 999px;
+    }
+    .ticket-meta {
+      font-size: 0.87rem;
+      color: var(--ink-muted);
+      border-top: 1px solid var(--surface-alt);
+      padding-top: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .savings-banner {
+      margin-top: 18px;
+      background: linear-gradient(135deg, #1E3A5F, #141B2D);
+      color: #fff;
+      border-radius: var(--radius);
+      padding: 20px 24px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .savings-banner.vn-banner {
+      background: linear-gradient(135deg, #165B45, #141B2D);
+    }
+    .savings-banner strong { color: #FFD166; }
+
+    .mini-table-wrap {
+      margin-top: 20px;
+      overflow-x: auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px 20px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.89rem;
+    }
+    th, td {
+      text-align: right;
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--surface-alt);
+    }
+    th {
+      font-weight: 800;
+      color: var(--indigo);
+      background: var(--bg);
+      white-space: nowrap;
+    }
+    tr:last-child td { border-bottom: none; }
+
+    /* Itinerary Filter & Timeline */
+    .itin-controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 22px;
+    }
+    .filter-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .pill-btn {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--ink-muted);
+      font-family: inherit;
+      font-weight: 600;
+      font-size: 0.86rem;
+      padding: 8px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.18s;
+    }
+    .pill-btn:hover { border-color: var(--ink); color: var(--ink); }
+    .pill-btn.active {
+      background: var(--ink);
+      color: #fff;
+      border-color: var(--ink);
+    }
+    .pill-btn.vn-pill.active {
+      background: var(--vietnam-jade);
+      border-color: var(--vietnam-jade);
+    }
+    .pill-btn.th-pill.active {
+      background: var(--ocean);
+      border-color: var(--ocean);
+    }
+    .fav-counter {
+      font-size: 0.86rem;
+      font-weight: 700;
+      color: var(--gold);
+      background: var(--gold-soft);
+      padding: 7px 14px;
+      border-radius: 999px;
+      border: 1px solid #EED49B;
+      cursor: pointer;
+    }
+
+    .days-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .day-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px 22px;
+      box-shadow: var(--shadow-sm);
+      border-right: 6px solid var(--torii);
+    }
+    .day-card[data-region="kyoto"] { border-right-color: var(--indigo); }
+    .day-card[data-region="osaka"] { border-right-color: var(--gold); }
+    .day-card[data-region="south"] { border-right-color: var(--matcha); }
+    .day-card[data-region="thailand"] { border-right-color: var(--ocean); }
+    .day-card[data-region="vietnam"] { border-right-color: var(--vietnam-jade); }
+
+    .day-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+    .day-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .day-num {
+      background: var(--ink);
+      color: #fff;
+      font-weight: 800;
+      font-size: 0.81rem;
+      padding: 4px 11px;
+      border-radius: 8px;
+      white-space: nowrap;
+    }
+    .day-num.vn { background: var(--vietnam-jade); }
+    .day-num.th { background: var(--ocean); }
+    .day-date { font-size: 0.83rem; color: var(--ink-muted); font-weight: 600; }
+    .day-title { font-size: 1.13rem; font-weight: 800; color: var(--ink); }
+    .fav-btn {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      color: var(--ink-muted);
+      font-family: inherit;
+      font-size: 0.8rem;
+      font-weight: 700;
+      padding: 5px 11px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.18s;
+    }
+    .fav-btn.starred {
+      background: var(--gold-soft);
+      border-color: var(--gold);
+      color: #9A6700;
+    }
+    .day-summary {
+      font-size: 0.93rem;
+      color: var(--ink-muted);
+      margin-bottom: 12px;
+    }
+    .places-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .place-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      padding: 6px 12px;
+      border-radius: 10px;
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: var(--ink);
+    }
+    .place-chip.rare {
+      background: var(--matcha-soft);
+      border-color: #B7DEC8;
+      color: #1B4D38;
+    }
+    .place-chip.rare-vn {
+      background: var(--vietnam-jade-soft);
+      border-color: #9DD9C3;
+      color: #124E3B;
+    }
+    .transit-note {
+      margin-top: 10px;
+      font-size: 0.84rem;
+      color: var(--indigo);
+      font-weight: 600;
+    }
+
+    /* Tips Grid */
+    .tip-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 20px;
+    }
+    .tip-icon { font-size: 1.5rem; margin-bottom: 8px; display: block; }
+    .tip-title { font-weight: 800; font-size: 1.02rem; margin-bottom: 6px; }
+    .tip-body { font-size: 0.9rem; color: var(--ink-muted); }
+
+    /* Footer */
+    footer {
+      margin-top: 64px;
+      background: var(--ink);
+      color: rgba(255, 255, 255, 0.8);
+      padding: 40px 20px;
+      text-align: center;
+    }
+    footer p { max-width: 740px; margin: 6px auto; font-size: 0.9rem; }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%) translateY(90px);
+      background: var(--ink);
+      color: #fff;
+      padding: 12px 22px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.92rem;
+      box-shadow: var(--shadow-lg);
+      transition: transform 0.25s ease;
+      z-index: 200;
+    }
+    .toast.show { transform: translateX(-50%) translateY(0); }
+
+    @media (max-width: 640px) {
+      .hero { padding: 48px 16px 44px; }
+      section { padding: 44px 0 16px; }
+      .nav-inner { padding: 10px 14px; }
+      .share-btn span.txt { display: none; }
+      .airport-code { font-size: 1.38rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Navbar -->
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a href="#top" class="brand">
+        <span class="brand-dot"></span>
+        <span>יפן + תאילנד / וייטנאם 2027</span>
+      </a>
+      <div class="nav-links">
+        <a href="#overview">2 המסלולים</a>
+        <a href="#big3">3 הערים הגדולות</a>
+        <a href="#south">דרום יפן הנדיר</a>
+        <a href="#sea">תאילנד vs וייטנאם</a>
+        <a href="#vietnam-hub">🇻🇳 מחלקת וייטנאם</a>
+        <a href="#flights">דילים וטיסות</a>
+        <a href="#itinerary">תוכנית יומית</a>
+        <a href="#tips">טיפים</a>
+      </div>
+      <button class="share-btn" onclick="copyWhatsAppSummary()">
+        <span>📲</span>
+        <span class="txt">העתק לוואטסאפ</span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header class="hero" id="top">
+    <div class="hero-inner">
+      <div class="hero-pill">✈️ אוגוסט – ספטמבר 2027 • 100% טיסות ישירות בשתי האופציות • מסלול לחברים</div>
+      <h1>הטיול הגדול: <span>יפן הקלאסית, הדרום הנדיר + תאילנד או וייטנאם</span></h1>
+      <p class="hero-sub">
+        שני מסלולי-על מלאים לבחירת החבר׳ה: מתחילים ב-24 ימים מטורפים ביפן (טוקיו, קיוטו, אוסקה והדרום הכי נדיר שיש) — ומסיימים או בחופים של <strong>תאילנד</strong> או בנופי הפרא והאורז הזהוב של <strong>צפון וייטנאם</strong>, עם טיסה ישירה חזרה לישראל!
+      </p>
+
+      <div class="hero-cta-row">
+        <a href="#flights" class="hero-track-btn th" onclick="switchFlightCountry('thailand'); filterRegion('all_th');">
+          <span>🇹🇭</span>
+          <span>מסלול א׳: יפן + תאילנד (החל מ-₪4,493)</span>
+        </a>
+        <a href="#vietnam-hub" class="hero-track-btn vn" onclick="switchFlightCountry('vietnam'); filterRegion('all_vn');">
+          <span>🇻🇳</span>
+          <span>מסלול ב׳: יפן + וייטנאם (החל מ-₪6,482)</span>
+        </a>
+      </div>
+
+      <div class="hero-stats">
+        <div class="stat-card">
+          <div class="stat-val">10.8 – 12/14.9</div>
+          <div class="stat-lbl">יציאה החל מ-10.8 (גמיש גם ל-17.8)</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-val">24 + 8–10 לילות</div>
+          <div class="stat-lbl">יפן + סיומת תאילנד (8) או וייטנאם (10)</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-val">₪4,493 / ₪6,482</div>
+          <div class="stat-lbl">טיסות ישירות: תאילנד vs וייטנאם</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-val">100% ישיר</div>
+          <div class="stat-lbl">TLV→טוקיו • דרום יפן→יעד • יעד→TLV</div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- Visual Route Overview — Both Tracks -->
+    <section id="overview">
+      <div class="section-header">
+        <span class="section-eyebrow">מבט על — שתי האופציות</span>
+        <h2 class="section-title">ציר התנועה של שני המסלולים (0 חזרות אחורה!)</h2>
+        <p class="section-desc">
+          שני המסלולים חולקים את אותם 24 הימים הראשונים ביפן — ההבדל החכם הוא בסוף דרום יפן: לטסים ל<strong>תאילנד</strong> מסיימים באוקינאווה (טיסה ישירה ב-₪487), ולטסים ל<strong>וייטנאם</strong> מסיימים בפוקואוקה שבקיושו (טיסה ישירה להאנוי ב-4.5 שעות, ₪548!).
+        </p>
+      </div>
+
+      <div class="route-stack">
+        <!-- Route A: Thailand -->
+        <div class="route-card th-card">
+          <div style="font-weight:800; font-size:0.96rem; color:var(--ocean);">🇹🇭 אופציה א׳: יפן + תאילנד (33 לילות • 10.8 – 12.9.2027 • 100% טיסות ישירות)</div>
+          <div class="route-flow">
+            <div class="route-node flight-end"><span>🛫 ת״א</span><span class="rn-days">10.8 ישיר</span></div>
+            <span class="route-arrow">←</span>
+            <a href="#itinerary" class="route-node" onclick="filterRegion('tokyo')"><span>🗼 טוקיו</span><span class="rn-days">6 לילות</span></a>
+            <span class="route-arrow">←</span>
+            <a href="#itinerary" class="route-node" onclick="filterRegion('kyoto')"><span>⛩️ קיוטו + נארה</span><span class="rn-days">5 לילות</span></a>
+            <span class="route-arrow">←</span>
+            <a href="#itinerary" class="route-node" onclick="filterRegion('osaka')"><span>🏮 אוסקה</span><span class="rn-days">3 לילות</span></a>
+            <span class="route-arrow">←</span>
+            <a href="#itinerary" class="route-node jp-south" onclick="filterRegion('south')"><span>🌋 קיושו + יאקושימה + אוקינאווה</span><span class="rn-days">10 לילות</span></a>
+            <span class="route-arrow">←</span>
+            <a href="#itinerary" class="route-node thailand" onclick="filterRegion('thailand')"><span>🏝️ בנגקוק + איי המפרץ</span><span class="rn-days">8 לילות</span></a>
+            <span class="route-arrow">←</span>
+            <div class="route-node flight-end"><span>🛬 ת״א</span><span class="rn-days">12.9 ישיר אל על</span></div>
+          </div>
+        </div>
+
+        <!-- Route B: Vietnam -->
+        <div class="route-card vn-card">
+          <div style="font-weight:800; font-size:0.96rem; color:var(--vietnam-jade);">🇻🇳 אופציה ב׳: יפן + צפון וייטנאם (35 לילות • 10.8 – 14.9.2027 • 100% טיסות ישירות)</div>
+          <div class="route-flow">
+            <div class="route-node flight-end"><span>🛫 ת״א</span><span class="rn-days">10.8 ישיר</span></div>
+            <span class="route-arrow">←</span>
+            <a href="#itinerary" class="route-node" onclick="filterRegion('tokyo')"><span>🗼 טוקיו</span><span class="rn-days">6 לילות</span></a>
+            <span class="route-arrow">←</span>
+            <a href="#itinerary" class="route-node" onclick="filterRegion('kyoto')"><span>⛩️ קיוטו + נארה</span><span class="rn-days">5 לילות</span></a>
+            <span class="route-arrow">←</span>
+            <a href="#itinerary" class="route-node" onclick="filterRegion('osaka')"><span>🏮 אוסקה</span><span class="rn-days">3 לילות</span></a>
+            <span class="route-arrow">←</span>
+            <a href="#itinerary" class="route-node jp-south" onclick="filterRegion('south')"><span>🌋 קיושו + יאקושימה → פוקואוקה</span><span class="rn-days">10 לילות</span></a>
+            <span class="route-arrow">←</span>
+            <a href="#itinerary" class="route-node vietnam" onclick="filterRegion('vietnam')"><span>🐉 האנוי + האלונג ביי + נין בין + הא ג׳יאנג / סאפה</span><span class="rn-days">10 לילות</span></a>
+            <span class="route-arrow">←</span>
+            <div class="route-node flight-end"><span>🛬 ת״א</span><span class="rn-days">14.9 ישיר ארקיע</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Big 3 Cities -->
+    <section id="big3">
+      <div class="section-header">
+        <span class="section-eyebrow">המשולש הקלאסי</span>
+        <h2 class="section-title">שלוש הערים הגדולות ביפן — כמה זמן באמת צריך בכל אחת?</h2>
+        <p class="section-desc">
+          חלוקה מדויקת שמאפשרת לחוות כל עיר לעומק בלי להישחק, ולהשאיר מספיק זמן לדרום יפן הנדיר ולסיומת בתאילנד או וייטנאם.
+        </p>
+      </div>
+
+      <div class="grid-3">
+        <div class="card">
+          <div class="city-top">
+            <div>
+              <div class="city-name">🗼 טוקיו (Tokyo)</div>
+              <div class="city-jp">東京 • העתיד, האופנה, האנימה והטירוף</div>
+            </div>
+            <div class="days-badge">6 לילות</div>
+          </div>
+          <p style="font-size:0.93rem; color:var(--ink-muted);">
+            טוקיו היא לא עיר אחת אלא 10 ערים שונות שמחוברות ברכבת. 5 ימים מלאים לשכונות השונות + יום טיול חובה אחד החוצה (האקונה והר פוג׳י, ניקו או קמקורה) זה המינון המושלם.
+          </p>
+          <ul class="city-list">
+            <li>שיבויה (מעבר החצייה + Shibuya Sky), האראג׳וקו ושינג׳וקו</li>
+            <li>אסקוסה המסורתית, אקיהברה (גיימינג ואנימה) ואואנו</li>
+            <li>מוזיאון teamLab, אודאיבה, גינזה ומגדל טוקיו</li>
+            <li>יום טיול מחוץ לעיר: האקונה &amp; הר פוג׳י או ניקו</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <div class="city-top">
+            <div>
+              <div class="city-name">⛩️ קיוטו (Kyoto)</div>
+              <div class="city-jp">京都 • המקדשים, הגיישות ויערות הבמבוק</div>
+            </div>
+            <div class="days-badge kyoto">5 לילות</div>
+          </div>
+          <p style="font-size:0.93rem; color:var(--ink-muted);">
+            קיוטו מפוזרת גאוגרפית ועמוסה באתרים איקוניים. 3.5 ימים לקיוטו עצמה בקצב נעים (כדי לא לסבול מ״עייפות מקדשים״) + יום שלם לנארה (פארק הצבאים) ואוג׳י (בירת המאצ׳ה).
+          </p>
+          <ul class="city-list">
+            <li>פושימי אינארי (אלפי השערים האדומים) ואזור היגשיאמה</li>
+            <li>רובע הגיישות גיון, קיומיזודרה ופונטוצ׳ו</li>
+            <li>יער הבמבוק ארשיאמה, מקדש הזהב ופנינת הפסלים Otagi</li>
+            <li>יום טיול לנארה ואוג׳י + מסלול ההר הקסום קוראמה–קיבונה</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <div class="city-top">
+            <div>
+              <div class="city-name">🏮 אוסקה (Osaka)</div>
+              <div class="city-jp">大阪 • חיי לילה, אנרגיה, שווקים ופארקים</div>
+            </div>
+            <div class="days-badge osaka">3 לילות</div>
+          </div>
+          <p style="font-size:0.93rem; color:var(--ink-muted);">
+            אוסקה משוחררת, צעירה וקומפקטית מטוקיו. יומיים מעולים מספיקים לשכונות העיר + יום אחד לבחירה בין יוניברסל סטודיוס (סופר נינטנדו!) לטירת הימג׳י המטורפת.
+          </p>
+          <ul class="city-list">
+            <li>דוטונבורי המואר בלילה, שינסקאי הרטרו ומגדל אואמדה סקיי</li>
+            <li>טירת אוסקה, מקדש ראש האריה (Namba Yasaka) ו-Den Den Town</li>
+            <li>מקדש Katsuo-ji (אלפי בובות דארומה בהרים)</li>
+            <li>יום לבחירה: Universal Studios Japan או טירת הימג׳י + קובה</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footnote-box">
+        <strong>הערה קטנה למדייקים:</strong> מבחינת אוכלוסייה, העיר השנייה בגודלה ביפן היא <strong>יוקוהמה</strong>, אבל היא צמודה לטוקיו (30 דקות רכבת) ומתפקדת כחלק מהמטרופולין שלה. בעולם הטיולים, "שלוש הערים הגדולות" הן תמיד <strong>טוקיו, קיוטו ואוסקה</strong> — ומי שרוצה יכול לשלב את יוקוהמה כחצי יום מתוך טוקיו.
+      </div>
+    </section>
+
+    <!-- Rare Southern Japan -->
+    <section id="south">
+      <div class="section-header">
+        <span class="section-eyebrow">95% מהתיירים מפספסים</span>
+        <h2 class="section-title">דרום יפן — המקומות הכי נדירים ומטורפים לבקר בהם</h2>
+        <p class="section-desc">
+          אם טוקיו וקיוטו הן יפן שכולם ראו באינסטגרם, דרום יפן (האי קיושו, האי יאקושימה ואיי אוקינאווה) הוא עולם אחר לגמרי: הרי געש פעילים, קניוני בזלת, מעיינות חמים בתוך הים ויערות עתיקים מהאגדות.
+        </p>
+      </div>
+
+      <div class="rare-grid">
+        <div class="rare-card">
+          <div class="rare-head">
+            <span class="rarity-tag ultra">נדיר בטירוף ★★★★★</span>
+            <span class="rare-loc">דרום קגושימה • אי מורשת UNESCO</span>
+          </div>
+          <div class="rare-title">🌲 האי יאקושימה (Yakushima)</div>
+          <div class="rare-desc">
+            אי הררי סובטרופי שהיווה את ההשראה לסרט ״הנסיכה מונונוקי״ של סטודיו ג׳יבלי. יערות טחב ירוקים-זוהרים, ארזים עתיקים בני 2,000 עד 7,200 שנה, מפלי ענק וקופים וצבאים חופשיים בכל פינה.
+          </div>
+          <div class="rare-must">
+            <strong>השיא הנדיר:</strong> טבילה ב-<strong>Hirauchi Kaichu Onsen</strong> — בריכות מעיינות חמים טבעיות שנוצרו בתוך סלעי האוקיינוס ונגלות רק בשפל!
+          </div>
+        </div>
+
+        <div class="rare-card">
+          <div class="rare-head">
+            <span class="rarity-tag ultra">וואו ויזואלי ★★★★★</span>
+            <span class="rare-loc">מיאזאקי • לב האי קיושו</span>
+          </div>
+          <div class="rare-title">🛶 קניון טאקצ׳יהו (Takachiho Gorge)</div>
+          <div class="rare-desc">
+            קניון בזלתי צר ודרמטי שנוצר מהתפרצות הר הגעש אסו, עם מי טורקיז עמוקים ומפל Manai שנופל 17 מטר ישר לנהר. שוכרים סירת משוטים וחותרים ממש מתחת למפל.
+          </div>
+          <div class="rare-must">
+            <strong>הסוד שליד:</strong> מערת <strong>Amanoyasugawara</strong> — מערת נהר מיתולוגית מלאה באלפי מגדלי אבני משאלות.
+          </div>
+        </div>
+
+        <div class="rare-card">
+          <div class="rare-head">
+            <span class="rarity-tag">כוח טבע מטורף ★★★★☆</span>
+            <span class="rare-loc">קומאמוטו • קיושו</span>
+          </div>
+          <div class="rare-title">🌋 הר הגעש אסו (Mount Aso)</div>
+          <div class="rare-desc">
+            אחת הקלדרות הגעשיות הגדולות בכדור הארץ. עולים עד שפת לוע <strong>Nakadake</strong> הפעיל והמעשן עם אגם חומצי טורקיז בתוכו, ונוסעים דרך מישורי Kusasenri הירוקים עם סוסים חופשיים.
+          </div>
+          <div class="rare-must">
+            <strong>תצפית חובה:</strong> <strong>Daikanbo Lookout</strong> — תצפית 360° בלתי נתפסת על כל הלוע העצום.
+          </div>
+        </div>
+
+        <div class="rare-card">
+          <div class="rare-head">
+            <span class="rarity-tag">סוד מקומי ★★★★★</span>
+            <span class="rare-loc">קומאמוטו • עמק מבודד</span>
+          </div>
+          <div class="rare-title">♨️ קורוקאווה אונסן (Kurokawa Onsen)</div>
+          <div class="rare-desc">
+            כפר מעיינות חמים מסורתי מעץ החבוי בתוך עמק מיוער בלי שלטי ניאון ובלי תיירות המונית. לובשים יוקטה, קונים ״פס עץ״ (Tegata) ומדלגים בין מעיינות חמים פתוחים ביער ומערות אדים.
+          </div>
+          <div class="rare-must">
+            <strong>חוויה חד-פעמית:</strong> אמבטיית המערה ב-Shinmeikan או המעיין הפתוח מול המפל.
+          </div>
+        </div>
+
+        <div class="rare-card">
+          <div class="rare-head">
+            <span class="rarity-tag">נדיר &amp; משוגע ★★★★☆</span>
+            <span class="rare-loc">דרום קיושו • מפרץ טרופי</span>
+          </div>
+          <div class="rare-title">🔥 קגושימה, סאקוראג׳ימה וחול איבוסוקי</div>
+          <div class="rare-desc">
+            עיר חוף שמשית שיושבת מול <strong>סאקוראג׳ימה</strong> — הר געש פעיל שפולט ענני עשן מדי יום (15 דקות במעבורת!). שעה דרומה משם נמצאת <strong>איבוסוקי</strong>.
+          </div>
+          <div class="rare-must">
+            <strong>השיא הנדיר:</strong> <strong>Sunamushi Onsen</strong> — קוברים אתכם בחול שחור וולקני רותח טבעית ממש על חוף הים!
+          </div>
+        </div>
+
+        <div class="rare-card">
+          <div class="rare-head">
+            <span class="rarity-tag ocean">גן עדן טרופי ★★★★★</span>
+            <span class="rare-loc">אוקינאווה • 50 דק׳ מנאהה</span>
+          </div>
+          <div class="rare-title">🐢 איי קראמה (Zamami &amp; Aka — Kerama Blue)</div>
+          <div class="rare-desc">
+            למים של איי קראמה יש גוון כחול-טורקיז כל כך צלול שהמציאו לו שם רשמי: <strong>Kerama Blue</strong>. <em>(במסלול וייטנאם אפשר להחליף את אוקינאווה ב<strong>נגסאקי + אי הרפאים Gunkanjima</strong> ולטוס ישיר מפוקואוקה להאנוי!)</em>
+          </div>
+          <div class="rare-must">
+            <strong>השיא הנדיר:</strong> שנורקלינג ישירות מהחוף (Ama Beach) לצד צבי ים ענקיים בשוניות אלמוגים בתוליות.
+          </div>
+        </div>
+      </div>
+
+      <div class="footnote-box" style="margin-top:20px; border-right-color: var(--matcha);">
+        <strong>עוד 2 בונוסים נדירים בקיושו (מושלם במיוחד אם בוחרים במסלול וייטנאם וטסים ישיר מפוקואוקה!):</strong>
+        (1) <strong>אי הרפאים Gunkanjima (השימה)</strong> מול נגסאקי — אי בטון נטוש ומצמרר בלב ים שנראה כמו סט מסרט אפוקליפטי;
+        (2) <strong>מקדש Nanzoin</strong> ליד פוקואוקה — פסל הבודהה השוכב מברונזה הגדול בעולם, חבוי ביער שקט שכמעט אין בו תיירים זרים!
+      </div>
+    </section>
+
+    <!-- Thailand vs Vietnam Comparison -->
+    <section id="sea">
+      <div class="section-header">
+        <span class="section-eyebrow">הראש-בראש לחברים</span>
+        <h2 class="section-title">תאילנד או וייטנאם לסיומת? שתי האופציות המלאות זו מול זו</h2>
+        <p class="section-desc">
+          שתיהן מאפשרות טיסות ישירות לישראל! ההחלטה שלכם היא בין <strong>חופים, מנוחה ודיל טיסות זול יותר (תאילנד)</strong> לבין <strong>נופי ההרים המטורפים בעולם בעונת קציר האורז הזהוב (צפון וייטנאם)</strong>.
+        </p>
+      </div>
+
+      <div class="grid-2">
+        <div class="vs-card winner">
+          <span class="winner-ribbon">🏆 הכי משתלם + חופים &amp; צ׳יל</span>
+          <h3 style="font-size:1.45rem; font-weight:900;">🇹🇭 אופציה א׳: תאילנד (בנגקוק + איי המפרץ)</h3>
+          <ul class="vs-list">
+            <li><span>✅</span><div><strong>טיסות ישירות לישראל 6 ימים בשבוע:</strong> אל על מבנגקוק (א׳–ה׳ ושבת) ומפוקט (ג׳/ד׳/ש׳).</div></li>
+            <li><span>💰</span><div><strong>זול יותר ב-~₪1,800–₪2,000 לאדם:</strong> כרטיס Multi-City אחד באל על (`TLV→NRT` + `BKK→TLV`) ב-₪4,006–₪4,303 + ישיר מאוקינאווה ב-₪487 = <strong>₪4,493–₪4,790</strong> סה״כ!</div></li>
+            <li><span>🏝️</span><div><strong>הווייב:</strong> אחרי 24 יום אינטנסיביים ביפן — 8 ימים של חופים טורקיזיים (קוסמוי, קופנגן, קו טאו), מסאז׳ים ב-₪30, שייקים, חיי לילה וקניות בבנגקוק.</div></li>
+          </ul>
+        </div>
+
+        <div class="vs-card vn-box">
+          <span class="winner-ribbon vn">🐉 הכי הרפתקני + שיא העונה בנופים!</span>
+          <h3 style="font-size:1.45rem; font-weight:900;">🇻🇳 אופציה ב׳: צפון וייטנאם (האנוי, האלונג, נין בין, הא ג׳יאנג / סאפה)</h3>
+          <ul class="vs-list">
+            <li><span>✈️</span><div><strong>100% טיסות ישירות אפשריות!</strong> `TLV→NRT` (אל על) + `FUK→HAN` ישיר (4.5 ש׳ ב-₪548!) + `HAN→TLV` ישיר ב<strong>ארקיע IZ 596</strong> (שלישי 14.9 או חמישי 16.9, 18:35→03:15+1).</div></li>
+            <li><span>💸</span><div><strong>עלות הטיסות (שני כיוונים נפרדים):</strong> ₪3,341–₪3,727 (אל על) + ₪548 (פוקואוקה→האנוי) + ₪2,593 (ארקיע ישיר) = <strong>₪6,482–₪6,868</strong> סה״כ. *(בפועל, השהייה והאוכל בווייטנאם זולים מאוד ומקזזים חלק מהפער!).*</div></li>
+            <li><span>🌾</span><div><strong>הווייב (טיימינג נדיר!):</strong> אמצע ספטמבר זו בדיוק <strong>עונת טרסות האורז הזהובות</strong> בצפון וייטנאם! שיט יוקרתי בלן-הא / האלונג ביי, הא ג׳יאנג לופ באופנועים, נהרות ומערות בנין בין והאנוי המטורפת.</div></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="weather-alert">
+        <strong>☀️ טיפ מזג אוויר (ספטמבר):</strong>
+        ב<strong>תאילנד</strong> — בוחרים ב<strong>איי המפרץ (קוסמוי/קופנגן/קו טאו)</strong> כי פוקט וקראבי בשיא המונסון.
+        ב<strong>וייטנאם</strong> — אמצע ספטמבר הוא בדיוק המעבר היפה לסתיו בצפון: פחות חום ולחות בהאנוי, אוויר הרים קריר ונעים בסאפה/הא ג׳יאנג, ושדות האורז הופכים לירוק-זהב!
+      </div>
+    </section>
+
+    <!-- NEW DEDICATED VIETNAM SECTION -->
+    <section id="vietnam-hub">
+      <div class="section-header">
+        <span class="section-eyebrow vn">🇻🇳 מחלקת יפן + וייטנאם • מסלול מלא</span>
+        <h2 class="section-title">יפן + צפון וייטנאם: למה אמצע ספטמבר שם זה פשוט חלום</h2>
+        <p class="section-desc">
+          אם החבר׳ה בעניין של הרפתקה, טבע פראי, שייט בין צוקי ענק ומסע אופנועים/טרקים בהרים — צפון וייטנאם מספקת סיומת מטורפת שנגמרת בטיסה ישירה מהאנוי לנתב״ג! הנה 6 התחנות הגדולות של חלק וייטנאם (10 לילות: 4–14 בספטמבר 2027):
+        </p>
+      </div>
+
+      <div class="rare-grid">
+        <div class="rare-card vn-highlight">
+          <div class="rare-head">
+            <span class="rarity-tag ultra">שיא החיים ★★★★★</span>
+            <span class="rare-loc">צפון רחוק • גבול סין</span>
+          </div>
+          <div class="rare-title">🏍️ הא ג׳יאנג לופ (Ha Giang Loop)</div>
+          <div class="rare-desc">
+            נחשב לאחד ממסעות הדרכים המדהימים בכדור הארץ (3–4 ימים עם נהג מקומי Easy Rider או נהיגה עצמית). מעבר ההרים <strong>Ma Pi Leng Pass</strong>, שייט בקניון נהר <strong>Nho Que</strong> הטורקיזי, כפרי מיעוטים ונופים שאין להם תחרות.
+          </div>
+          <div class="rare-must">
+            <strong>חלופה רגועה יותר:</strong> <strong>סאפה (Sapa)</strong> — טרקים בין טרסות האורז הזהובות של עמק Muong Hoa ורכבל לפסגת Fansipan (3,143 מ׳ — ״גג הודו-סין״).
+          </div>
+        </div>
+
+        <div class="rare-card vn-highlight">
+          <div class="rare-head">
+            <span class="rarity-tag vn">אייקון עולמי ★★★★★</span>
+            <span class="rare-loc">2.5 שעות מהאנוי • UNESCO</span>
+          </div>
+          <div class="rare-title">⛵ קרוז לילה ב-Lan Ha Bay &amp; Ha Long Bay</div>
+          <div class="rare-desc">
+            לילה על ספינת בוטיק בין 1,600 איי גיר ענקיים שמזדקרים ממי האמרלד. הסוד המקומי: לבחור מסלול דרך <strong>Lan Ha Bay</strong> (ממש צמוד להאלונג ביי — אותו נוף מטורף עם 80% פחות סירות תיירים!).
+          </div>
+          <div class="rare-must">
+            <strong>כולל:</strong> קיאקים דרך מערות ים (Dark &amp; Bright Cave), קפיצות למים מהספינה, שקיעה על הסיפון ודייג דיונונים בלילה.
+          </div>
+        </div>
+
+        <div class="rare-card vn-highlight">
+          <div class="rare-head">
+            <span class="rarity-tag vn">״האלונג ביי ביבשה״ ★★★★★</span>
+            <span class="rare-loc">שעתיים דרומית להאנוי</span>
+          </div>
+          <div class="rare-title">🐉 נין בין: Trang An &amp; תצפית הדרקון Hang Mua</div>
+          <div class="rare-desc">
+            שייט בסירת משוטים בשמורת <strong>Trang An</strong> העוברת בתוך 9 מערות נהר טבעיות בין מצוקים אנכיים (אתר הצילום של ״קינג קונג״) ומקדשים חבויים על המים.
+          </div>
+          <div class="rare-must">
+            <strong>התמונה של הטיול:</strong> טיפוס 500 מדרגות אל פסל הדרקון הענק בראש <strong>Hang Mua</strong> מול נהר טאם קוק והשדות.
+          </div>
+        </div>
+
+        <div class="rare-card vn-highlight">
+          <div class="rare-head">
+            <span class="rarity-tag gold">אנרגיה מטורפת ★★★★☆</span>
+            <span class="rare-loc">בירת וייטנאם • נמל החזרה לישראל</span>
+          </div>
+          <div class="rare-title">🏮 האנוי: הרובע העתיק, רחוב הרכבת וקפה ביצה</div>
+          <div class="rare-desc">
+            עיר בת 1,000 שנה מלאה בסמטאות צרות, אלפי קטנועים, אגם Hoan Kiem, <strong>רחוב הרכבת (Train Street)</strong> שבו רכבת עוברת סנטימטרים מבתי הקפה, וחיי לילה תוססים ברחוב Ta Hien.
+          </div>
+          <div class="rare-must">
+            <strong>בונוס מטורף ליד העיר:</strong> <strong>כפר הקטורת Quang Phu Cau</strong> — חצרות ענק מלאות באלפי אלומות קטורת אדומות וצבעוניות שמתייבשות בשמש!
+          </div>
+        </div>
+
+        <div class="rare-card vn-highlight">
+          <div class="rare-head">
+            <span class="rarity-tag gold">טיימינג נדיר! 🌾</span>
+            <span class="rare-loc">אמצע ספטמבר 2027</span>
+          </div>
+          <div class="rare-title">🌾 עונת קציר האורז הזהוב (Golden Harvest)</div>
+          <div class="rare-desc">
+            אנשים מתכננים טיול שלם לווייטנאם במיוחד לאמצע ספטמבר–תחילת אוקטובר! דווקא בתאריכים שלנו (9–13 בספטמבר), הטרסות ב-Hoang Su Phi / Ha Giang / Sapa הופכות מנוף ירוק לזהב בוהק.
+          </div>
+          <div class="rare-must">
+            <strong>טיפ ציוד:</strong> בערבים בהרים קריר ונעים (16–20°C) — להביא סווטשירט/מעיל רוח קל!
+          </div>
+        </div>
+
+        <div class="rare-card vn-highlight">
+          <div class="rare-head">
+            <span class="rarity-tag vn">טיפ לוגיסטי חכם ✈️</span>
+            <span class="rare-loc">מעבר מיפן לווייטנאם</span>
+          </div>
+          <div class="rare-title">🛫 איך מחברים את דרום יפן להאנוי בישיר?</div>
+          <div class="rare-desc">
+            מאוקינאווה <strong>אין</strong> טיסה ישירה להאנוי (רק 1-stop דרך טאיפיי ב-6.5 ש׳, ₪1,401). לעומת זאת, מ<strong>פוקואוקה (FUK)</strong> יש טיסות ישירות כל יום להאנוי ב-4.5 שעות (<strong>₪548</strong> ב-Vietjet או <strong>₪878</strong> ב-Vietnam Airlines)!
+          </div>
+          <div class="rare-must">
+            <strong>המהלך המנצח:</strong> במסלול יפן+וייטנאם עושים <strong>לולאת קיושו מושלמת</strong> (כולל יאקושימה + נגסאקי ואי הרפאים Gunkanjima) וממריאים ישיר מ-FUK ל-HAN!
+          </div>
+        </div>
+      </div>
+
+      <div class="weather-alert vn-gold">
+        <strong>🎯 רוצים ישר לראות את לו״ז וייטנאם המלא ואת דילי הטיסות של וייטנאם?</strong>
+        <div style="margin-top:10px; display:flex; flex-wrap:wrap; gap:10px;">
+          <a href="#flights" class="pill-btn vn-pill active" style="text-decoration:none;" onclick="switchFlightCountry('vietnam')">✈️ הצג דילי טיסות יפן + וייטנאם</a>
+          <a href="#itinerary" class="pill-btn vn-pill active" style="text-decoration:none;" onclick="filterRegion('vietnam')">🗓️ קפוץ ל-11 הימים של וייטנאם בלו״ז</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Flights Section — Supports BOTH Thailand & Vietnam -->
+    <section id="flights">
+      <div class="section-header">
+        <span class="section-eyebrow">נתונים אמיתיים מ-Google Flights • אוגוסט–ספטמבר 2027</span>
+        <h2 class="section-title">הדילים הכי טובים והשעות הכי נוחות (100% טיסות ישירות!)</h2>
+        <p class="section-desc">
+          בחרו כאן אם לבדוק את דילי הטיסות של <strong>יפן + תאילנד</strong> או של <strong>יפן + וייטנאם</strong> — כל התאריכים, מספרי הטיסה והמחירים נבדקו בזמן אמת החל מ-10 באוגוסט 2027:
+        </p>
+      </div>
+
+      <!-- Country Switcher -->
+      <div class="country-switch">
+        <button id="btnCountryTH" class="country-btn active-th" onclick="switchFlightCountry('thailand')">🇹🇭 טיסות: יפן + תאילנד (החל מ-₪4,493)</button>
+        <button id="btnCountryVN" class="country-btn" onclick="switchFlightCountry('vietnam')">🇻🇳 טיסות: יפן + וייטנאם (החל מ-₪6,482)</button>
+      </div>
+
+      <!-- Interactive Deal Switcher -->
+      <div class="deal-tabs" id="dealTabs"></div>
+
+      <!-- Dynamic Boarding Passes -->
+      <div class="boarding-wrap" id="boardingWrap"></div>
+
+      <!-- Savings / Summary Banner -->
+      <div class="savings-banner" id="savingsBanner"></div>
+
+      <!-- Complete Reference Table (Both Countries!) -->
+      <div class="mini-table-wrap">
+        <div style="font-weight:800; font-size:1rem; margin-bottom:10px; color:var(--ink);">📋 טבלת טיסות מלאה — גם לתאילנד וגם לווייטנאם (אוג׳–ספט׳ 2027)</div>
+        <table>
+          <thead>
+            <tr>
+              <th>מקטע</th>
+              <th>ימים עם טיסה ישירה</th>
+              <th>חברת תעופה &amp; שעות נוחות</th>
+              <th>מחיר שנמצא</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>ת״א → טוקיו (TLV → NRT)</strong></td>
+              <td>שני, שלישי, רביעי, שבת (אין בחמישי/שישי/ראשון)</td>
+              <td>אל על LY 91 • 19:45→13:15+1 (שבת: 23:30→17:00+1)</td>
+              <td><strong>₪3,341</strong> (17.8) / ₪3,727 (10–11.8) כיוון אחד</td>
+            </tr>
+            <tr>
+              <td><strong>🇹🇭 בנגקוק → ת״א (BKK → TLV)</strong></td>
+              <td>ראשון–חמישי + שבת (אין בשישי)</td>
+              <td>אל על LY 82 • 23:55→06:40+1 או LY 80 • 20:00→02:50+1</td>
+              <td><strong>₪1,926</strong> (12.9) / ₪2,156 (13–16.9, 18.9)</td>
+            </tr>
+            <tr>
+              <td><strong>🇹🇭 פוקט → ת״א (HKT → TLV)</strong></td>
+              <td>שלישי, רביעי, שבת בלבד</td>
+              <td>אל על LY 88 • 13:40→20:20 (10 ש׳ 40 ד׳)</td>
+              <td><strong>₪1,928</strong> (14.9) / ₪2,159 (15.9, 18.9)</td>
+            </tr>
+            <tr>
+              <td><strong>🇹🇭 אוקינאווה → בנגקוק (OKA → DMK)</strong></td>
+              <td>חמישי, שבת, ראשון, שלישי</td>
+              <td>Thai AirAsia FD 241 • 16:05→18:35 (4.5 ש׳)</td>
+              <td><strong>₪487</strong> (שבת 4.9 / שלישי 7.9)</td>
+            </tr>
+            <tr>
+              <td><strong>🇹🇭 פוקואוקה → בנגקוק (FUK → DMK)</strong></td>
+              <td>כל יום!</td>
+              <td>Thai AirAsia • 08:15→11:45 (או THAI ל-BKK ב-11:35)</td>
+              <td><strong>₪529–₪552</strong> (5–6.9) • THAI: ₪1,531</td>
+            </tr>
+            <tr style="background:#F2FBF7;">
+              <td><strong>🇻🇳 האנוי → ת״א (HAN → TLV)</strong></td>
+              <td>שלישי (14.9) וחמישי (16.9) בלבד! *(מהו צ׳י מין אין ישיר)*</td>
+              <td>ארקיע IZ 596 (A330) • 18:35→03:15+1 (12 ש׳ 40 ד׳)</td>
+              <td><strong>₪2,593</strong> לכיוון אחד</td>
+            </tr>
+            <tr style="background:#F2FBF7;">
+              <td><strong>🇻🇳 פוקואוקה → האנוי (FUK → HAN)</strong></td>
+              <td>כל יום! (המעבר הכי טוב ליפן+וייטנאם)</td>
+              <td>Vietjet VJ 959 (08:55→11:25) / Vietnam Airlines VN 357 (10:00→12:30)</td>
+              <td><strong>₪548</strong> (שבת 4.9 / ג׳ 7.9) • VN: <strong>₪878</strong> יומי</td>
+            </tr>
+            <tr style="background:#F2FBF7;">
+              <td><strong>🇻🇳 אוסקה → האנוי (KIX → HAN)</strong></td>
+              <td>כל יום! (4 טיסות ישירות ביום)</td>
+              <td>Vietjet VJ 939 (09:20→12:20) / VJ 931 (15:30→18:30) / VN 335</td>
+              <td><strong>₪551</strong> (שבת 4.9) • VN: ₪909–₪1,196</td>
+            </tr>
+            <tr style="background:#F2FBF7;">
+              <td><strong>🇻🇳 אוקינאווה → האנוי (OKA → HAN)</strong></td>
+              <td>אין טיסות ישירות (רק 1-stop)</td>
+              <td>China Airlines דרך טאיפיי (11:55→16:25, 6.5 ש׳) / EVA Air (8.5 ש׳)</td>
+              <td>₪1,401 (China Airlines) / ₪1,121 (EVA)</td>
+            </tr>
+          </tbody>
+        </table>
+        <p style="font-size:0.82rem; color:var(--ink-muted); margin-top:10px;">
+          * המחירים נבדקו ב-Google Flights למבוגר אחד במחלקת תיירים. בחברות לואו-קוסט (AirAsia / Vietjet / Peach) תוספת מזוודה היא כ-₪100–₪150 (ב-Vietnam Airlines מזוודה כלולה בד״כ במחיר!).
+        </p>
+      </div>
+    </section>
+
+    <!-- Detailed Day-by-Day Itinerary -->
+    <section id="itinerary">
+      <div class="section-header">
+        <span class="section-eyebrow">התוכנית המלאה — יפן + תאילנד או וייטנאם</span>
+        <h2 class="section-title">יום אחרי יום: כל המקומות, השכונות והפנינים הנדירות</h2>
+        <p class="section-desc">
+          בלי לו״ז שעות לחוץ ובלי רשימת מסעדות — נטו המקומות הכי שווים לבקר בהם! השתמשו בכפתורי הסינון כדי לעבור בין <strong>מסלול יפן + תאילנד</strong> לבין <strong>מסלול יפן + וייטנאם</strong>, וסמנו <strong>״⭐ חובה״</strong> בימים שהכי אהבתם.
+        </p>
+      </div>
+
+      <div class="itin-controls">
+        <div class="filter-pills" id="regionPills">
+          <button class="pill-btn th-pill active" data-filter="all_th" onclick="filterRegion('all_th')">🇹🇭 מסלול מלא: יפן + תאילנד (33)</button>
+          <button class="pill-btn vn-pill" data-filter="all_vn" onclick="filterRegion('all_vn')">🇻🇳 מסלול מלא: יפן + וייטנאם (35)</button>
+          <button class="pill-btn" data-filter="tokyo" onclick="filterRegion('tokyo')">🗼 טוקיו (6)</button>
+          <button class="pill-btn" data-filter="kyoto" onclick="filterRegion('kyoto')">⛩️ קיוטו (5)</button>
+          <button class="pill-btn" data-filter="osaka" onclick="filterRegion('osaka')">🏮 אוסקה (3)</button>
+          <button class="pill-btn" data-filter="south" onclick="filterRegion('south')">🌋 דרום יפן הנדיר (10)</button>
+          <button class="pill-btn th-pill" data-filter="thailand" onclick="filterRegion('thailand')">🇹🇭 רק תאילנד (9)</button>
+          <button class="pill-btn vn-pill" data-filter="vietnam" onclick="filterRegion('vietnam')">🇻🇳 רק וייטנאם (11)</button>
+        </div>
+        <button class="fav-counter" id="favFilterBtn" onclick="toggleFavOnly()">
+          ⭐ המועדפים שלי: <span id="favCount">0</span>
+        </button>
+      </div>
+
+      <div class="days-grid" id="daysGrid"></div>
+    </section>
+
+    <!-- Practical Tips -->
+    <section id="tips">
+      <div class="section-header">
+        <span class="section-eyebrow">שלב הבא ולוגיסטיקה</span>
+        <h2 class="section-title">דברים חכמים לדעת לפני שסוגרים (בלי מלונות בינתיים!)</h2>
+      </div>
+
+      <div class="grid-3">
+        <div class="tip-card">
+          <span class="tip-icon">🚗</span>
+          <div class="tip-title">רכב שכור בקיושו וביקושימה</div>
+          <div class="tip-body">
+            בטוקיו, קיוטו ואוסקה — רק רכבות! אבל בקיושו (אסו, קורוקאווה, טאקצ׳יהו) ובאי יאקושימה, לשכור רכב לחבר׳ה (3–5 ימים) חוסך שעות ונותן גישה למקומות נדירים שאין אליהם אוטובוס. צריך רישיון בינלאומי מממסי.
+          </div>
+        </div>
+
+        <div class="tip-card">
+          <span class="tip-icon">🧳</span>
+          <div class="tip-title">משלוח מזוודות ביפן (Takkyubin)</div>
+          <div class="tip-body">
+            השירות הכי גאוני ביפן: שולחים את המזוודות הגדולות ישר ממלון למלון (דרך Yamato / 7-Eleven) ב-~₪60 למזוודה ומטיילים בשינקנסן או לאי יאקושימה רק עם תיק גב קל ליומיים!
+          </div>
+        </div>
+
+        <div class="tip-card">
+          <span class="tip-icon">🛂</span>
+          <div class="tip-title">ויזות וכניסה (תאילנד vs וייטנאם)</div>
+          <div class="tip-body">
+            <strong>יפן ותאילנד:</strong> ישראלים פטורים מוויזה מראש (כיום ממלאים רק טופס כניסה דיגיטלי חינמי TDAC/Visit Japan Web).<br />
+            <strong>וייטנאם:</strong> חייבים להוציא <strong>e-Visa אונליין</strong> (~$25) שבועיים מראש באתר הרשמי של ממשלת וייטנאם!
+          </div>
+        </div>
+
+        <div class="tip-card">
+          <span class="tip-icon">🚄</span>
+          <div class="tip-title">אל תקנו JR Pass ארצי מלא!</div>
+          <div class="tip-body">
+            אחרי עליית המחירים של ה-JR Pass, למסלול שלנו כרטיסי שינקנסן בודדים (באפליקציית SmartEX) + רכב שכור בקיושו יוצאים <strong>זולים בהרבה</strong> מהפס הארצי.
+          </div>
+        </div>
+
+        <div class="tip-card">
+          <span class="tip-icon">📱</span>
+          <div class="tip-title">Suica באייפון + eSIM אזורי</div>
+          <div class="tip-body">
+            מוסיפים כרטיס Suica ישירות ל-Apple Wallet (אפס עמידה בתור למכונות כרטיסים ביפן), ולוקחים eSIM אזורי לאסיה (Ubigi / Airalo) שעובד חלק ביפן, בתאילנד ובווייטנאם.
+          </div>
+        </div>
+
+        <div class="tip-card">
+          <span class="tip-icon">🏨</span>
+          <div class="tip-title">מלונות — בשלב 2!</div>
+          <div class="tip-body">
+            כמו שביקשתם, לא חיפשנו מלונות עדיין. קודם תחליטו בקבוצת החברים בין <strong>תאילנד</strong> ל<strong>וייטנאם</strong> ותנעלו תאריכי טיסה — ורק אז נחפש מלונות, ריוקאן וספינת קרוז שווים!
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p style="font-size:1.1rem; font-weight:800; color:#fff;">✈️ יפן + תאילנד / וייטנאם 2027 — התוכנית מוכנה לחברים!</p>
+    <p>אפשר לשלוח את קובץ ה-HTML הזה ישירות בוואטסאפ או לפתוח אותו מכל טלפון ומחשב. לחצו על כפתור ״העתק לוואטסאפ״ למעלה כדי לשלוח סיכום משווה של שתי האופציות לקבוצה.</p>
+  </footer>
+
+  <div class="toast" id="toast">הסיכום (כולל תאילנד + וייטנאם) הועתק! אפשר להדביק בוואטסאפ 🚀</div>
+
+  <script>
+    // ====== Flight Deals Data — BOTH Thailand & Vietnam (Verified Live on Google Flights Dec 25, 2026) ======
+    const dealsByCountry = {
+      thailand: {
+        bannerClass: "",
+        deals: [
+          {
+            id: "th_balanced",
+            tabTitle: "⭐ דיל 1: המומלץ והמאוזן (33 לילות)",
+            tabPrice: "~₪4,790",
+            tabSub: "יציאה בדיוק ב-10.8 • חזרה ב-12.9 • שעות לילה מושלמות",
+            bannerTitle: "טריק החיסכון של תאילנד (Multi-City / Open-Jaw באל על)",
+            bannerBody: "הזמנת ת״א→טוקיו + בנגקוק→ת״א בכרטיס אל על אחד עולה <strong>₪4,303</strong> במקום ₪5,653 לשני כיוונים נפרדים — חיסכון מיידי של <strong>₪1,350 לאדם!</strong>",
+            total: "₪4,790",
+            breakdown: "(₪4,303 אל על + ₪487 אוקינאווה→בנגקוק)",
+            tickets: [
+              {
+                cls: "",
+                label: "טיסה 1 • הלוך ליפן (חלק מ-Multi-City אל על)",
+                date: "שלישי, 10 באוגוסט 2027",
+                from: "TLV", fromCity: "תל אביב (נתב״ג)", dep: "19:45",
+                to: "NRT", toCity: "טוקיו נריטה", arr: "13:15 (+1)",
+                dur: "11 ש׳ 30 ד׳",
+                airline: "אל על LY 91 • Boeing 787 Dreamliner",
+                note: "שעות זהב: יוצאים בערב, ישנים בטיסה, נוחתים בצהריים בטוקיו — מינימום ג׳ט לג!"
+              },
+              {
+                cls: "mid",
+                label: "טיסה 2 • מדרום יפן לתאילנד",
+                date: "שבת, 4 בספטמבר 2027",
+                from: "OKA", fromCity: "אוקינאווה (נאהה)", dep: "16:05",
+                to: "DMK", toCity: "בנגקוק (דון מואנג)", arr: "18:35",
+                dur: "4 ש׳ 30 ד׳",
+                airline: "Thai AirAsia FD 241 • ₪487 בלבד",
+                note: "בלי קימה מוקדמת! נוחתים בערב בבנגקוק בדיוק לשווקי הלילה, ויום למחרת שוק צ׳אטוצ׳אק! (חלופה: פוקואוקה→בנגקוק 5.9 ב-₪552)"
+              },
+              {
+                cls: "ret",
+                label: "טיסה 3 • חזור ישיר לישראל (חלק מ-Multi-City אל על)",
+                date: "ראשון, 12 בספטמבר 2027",
+                from: "BKK", fromCity: "בנגקוק (סוברנבומי)", dep: "23:55",
+                to: "TLV", toCity: "תל אביב (נתב״ג)", arr: "06:40 (+1)",
+                dur: "10 ש׳ 45 ד׳",
+                airline: "אל על LY 82 • Boeing 777 (או LY 80 ב-20:00→02:50+1)",
+                note: "מנצלים יום שלם אחרון בבנגקוק, ישנים כל הטיסה ונוחתים בארץ בשני בבוקר ב-06:40."
+              }
+            ]
+          },
+          {
+            id: "th_cheapest",
+            tabTitle: "🔥 דיל 2: הכי זול! (26 לילות)",
+            tabPrice: "~₪4,493",
+            tabSub: "יציאה ב-17.8 • חזרה ב-12.9 • חוסך ₪300 לאדם",
+            bannerTitle: "הדיל הכי זול מכל האופציות (100% טיסות ישירות!)",
+            bannerBody: "כרטיס Multi-City אל על ב-17.8–12.9 עולה <strong>₪4,006</strong> בלבד (חוסך <strong>₪1,261</strong> מול שני כיוונים נפרדים!) + אוקינאווה→בנגקוק ב-₪487.",
+            total: "₪4,493",
+            breakdown: "(₪4,006 אל על + ₪487 ביניים)",
+            tickets: [
+              {
+                cls: "",
+                label: "טיסה 1 • התאריך הכי זול לאל על ישיר!",
+                date: "שלישי, 17 באוגוסט 2027",
+                from: "TLV", fromCity: "תל אביב (נתב״ג)", dep: "19:45",
+                to: "NRT", toCity: "טוקיו נריטה", arr: "13:15 (+1)",
+                dur: "11 ש׳ 30 ד׳",
+                airline: "אל על LY 91 • Boeing 787 Dreamliner",
+                note: "הזזה של שבוע קדימה מורידה את מחיר הכרטיס ב-~₪300 לאדם! (מתאימים את יפן ל-19 לילות + 7 לילות בתאילנד)."
+              },
+              {
+                cls: "mid",
+                label: "טיסה 2 • מדרום יפן לתאילנד",
+                date: "שבת, 4 בספטמבר (או שלישי 7.9) 2027",
+                from: "OKA", fromCity: "אוקינאווה (נאהה)", dep: "16:05",
+                to: "DMK", toCity: "בנגקוק (דון מואנג)", arr: "18:35",
+                dur: "4 ש׳ 30 ד׳",
+                airline: "Thai AirAsia FD 241 • ₪487 בלבד",
+                note: "אותו מחיר בדיוק גם ב-4.9 וגם ב-7.9! (חלופה מפוקואוקה ב-6.9: ₪529, או מאוסקה: ₪458)."
+              },
+              {
+                cls: "ret",
+                label: "טיסה 3 • היום הכי זול לחזרה מבנגקוק!",
+                date: "ראשון, 12 בספטמבר 2027",
+                from: "BKK", fromCity: "בנגקוק (סוברנבומי)", dep: "23:55",
+                to: "TLV", toCity: "תל אביב (נתב״ג)", arr: "06:40 (+1)",
+                dur: "10 ש׳ 45 ד׳",
+                airline: "אל על LY 82 (או LY 80 ב-20:00→02:50+1)",
+                note: "יום ראשון 12.9 הוא היום הזול ביותר בכל אמצע ספטמבר לחזרה ישירה מתאילנד."
+              }
+            ]
+          },
+          {
+            id: "th_extended",
+            tabTitle: "🗓️ דיל 3: אמצע ספטמבר (34 לילות)",
+            tabPrice: "~₪4,955",
+            tabSub: "יציאה ב-11.8 • חזרה ב-14.9 (ישיר מבנגקוק או מפוקט!)",
+            bannerTitle: "אופציית מקסימום זמן + אפשרות לחזרה ישירה מפוקט!",
+            bannerBody: "Multi-City אל על ב-11.8–14.9 עולה <strong>₪4,468</strong> (חיסכון של <strong>₪1,415</strong> מול שני כיוונים נפרדים!).",
+            total: "₪4,955",
+            breakdown: "(₪4,468 אל על + ₪487 ביניים)",
+            tickets: [
+              {
+                cls: "",
+                label: "טיסה 1 • הלוך ישיר לטוקיו",
+                date: "רביעי, 11 באוגוסט 2027",
+                from: "TLV", fromCity: "תל אביב (נתב״ג)", dep: "19:45",
+                to: "NRT", toCity: "טוקיו נריטה", arr: "13:15 (+1)",
+                dur: "11 ש׳ 30 ד׳",
+                airline: "אל על LY 91 • Boeing 787 Dreamliner",
+                note: "זהה במחיר ובשעות ל-10.8 — מצוין אם מעדיפים להמריא ברביעי בערב."
+              },
+              {
+                cls: "mid",
+                label: "טיסה 2 • מדרום יפן לתאילנד",
+                date: "שלישי, 7 בספטמבר 2027",
+                from: "OKA", fromCity: "אוקינאווה (נאהה)", dep: "16:05",
+                to: "DMK", toCity: "בנגקוק (דון מואנג)", arr: "18:35",
+                dur: "4 ש׳ 30 ד׳",
+                airline: "Thai AirAsia FD 241 • ₪487 בלבד",
+                note: "נותן עוד 3 ימים אקסטרה ביפן לפני הטיסה לתאילנד."
+              },
+              {
+                cls: "ret",
+                label: "טיסה 3 • חזור ישיר מבנגקוק (או מפוקט!)",
+                date: "שלישי, 14 בספטמבר 2027",
+                from: "BKK", fromCity: "בנגקוק (או פוקט HKT)", dep: "23:55",
+                to: "TLV", toCity: "תל אביב (נתב״ג)", arr: "06:45 (+1)",
+                dur: "10 ש׳ 50 ד׳",
+                airline: "אל על ישיר (גם ב-16:05→22:55, או LY 88 מפוקט ב-13:40→20:20)",
+                note: "יתרון מיוחד לשלישי 14.9: יש גם טיסה ישירה של אל על מפוקט (HKT→TLV) ב-₪1,928!"
+              }
+            ]
+          }
+        ]
+      },
+
+      vietnam: {
+        bannerClass: "vn-banner",
+        deals: [
+          {
+            id: "vn_full",
+            tabTitle: "⭐ דיל VN-1: המלא והמושלם (35 לילות)",
+            tabPrice: "~₪6,868",
+            tabSub: "10.8 – 14.9 • 24 לילות יפן + 10 לילות צפון וייטנאם • 100% ישיר!",
+            bannerTitle: "100% טיסות ישירות ליפן + צפון וייטנאם (כולל האנוי→ת״א ישיר!)",
+            bannerBody: "בגלל שהלוך באל על וחזור בארקיע, מזמינים 3 כיוונים נפרדים — אבל מרוויחים <strong>10 לילות מלאים בצפון וייטנאם בדיוק בשיא עונת קציר האורז הזהוב!</strong> *(עם Vietnam Airlines כולל מזוודה בביניים: ~₪7,198)*.",
+            total: "₪6,868",
+            breakdown: "(₪3,727 אל על + ₪548 Vietjet + ₪2,593 ארקיע)",
+            tickets: [
+              {
+                cls: "",
+                label: "טיסה 1 • הלוך ישיר לטוקיו",
+                date: "שלישי, 10 באוגוסט 2027",
+                from: "TLV", fromCity: "תל אביב (נתב״ג)", dep: "19:45",
+                to: "NRT", toCity: "טוקיו נריטה", arr: "13:15 (+1)",
+                dur: "11 ש׳ 30 ד׳",
+                airline: "אל על LY 91 • Boeing 787 • ₪3,727",
+                note: "שעות מושלמות נגד ג׳ט לג: ישנים בטיסה ונוחתים בצהריים בטוקיו."
+              },
+              {
+                cls: "mid-vn",
+                label: "טיסה 2 • ישיר מדרום יפן (פוקואוקה) להאנוי!",
+                date: "שבת, 4 בספטמבר 2027",
+                from: "FUK", fromCity: "פוקואוקה (קיושו)", dep: "08:55",
+                to: "HAN", toCity: "האנוי (וייטנאם)", arr: "11:25",
+                dur: "4 ש׳ 30 ד׳",
+                airline: "Vietjet Air VJ 959 • ₪548 (או Vietnam Airlines VN 357 ב-10:00→12:30, ₪878)",
+                note: "שימו לב: מאוקינאווה אין ישיר להאנוי — מפוקואוקה יש ישיר מהיר ב-4.5 שעות ונוחתים כבר לפני הצהריים בהאנוי! (גם מאוסקה יש ישיר ב-₪551)."
+              },
+              {
+                cls: "ret-vn",
+                label: "טיסה 3 • חזור ישיר מהאנוי לישראל!",
+                date: "שלישי, 14 בספטמבר 2027",
+                from: "HAN", fromCity: "האנוי (Noi Bai)", dep: "18:35",
+                to: "TLV", toCity: "תל אביב (נתב״ג)", arr: "03:15 (+1)",
+                dur: "12 ש׳ 40 ד׳",
+                airline: "ארקיע IZ 596 (Airbus A330) • ₪2,593",
+                note: "הטיסה הישירה היחידה מווייטנאם לישראל! פועלת רק בשלישי (14.9) ובחמישי (16.9). שעת המראה מעולה שמאפשרת בוקר–צהריים רגועים בהאנוי."
+              }
+            ]
+          },
+          {
+            id: "vn_cheapest",
+            tabTitle: "🔥 דיל VN-2: הכי זול לווייטנאם! (28 לילות)",
+            tabPrice: "~₪6,482",
+            tabSub: "17.8 – 14.9 • 20 לילות יפן + 7 לילות וייטנאם • חוסך ₪386 לאדם",
+            bannerTitle: "השילוב הכי זול ליפן + וייטנאם בטיסות ישירות!",
+            bannerBody: "יציאה ב-17.8 מורידה את מחיר אל על ב-<strong>₪386 לאדם</strong> (₪3,341), וטיסת הביניים מפוקואוקה בשלישי 7.9 נשארת במחיר המינימום של <strong>₪548</strong>!",
+            total: "₪6,482",
+            breakdown: "(₪3,341 אל על + ₪548 Vietjet + ₪2,593 ארקיע)",
+            tickets: [
+              {
+                cls: "",
+                label: "טיסה 1 • התאריך הכי זול לאל על ישיר!",
+                date: "שלישי, 17 באוגוסט 2027",
+                from: "TLV", fromCity: "תל אביב (נתב״ג)", dep: "19:45",
+                to: "NRT", toCity: "טוקיו נריטה", arr: "13:15 (+1)",
+                dur: "11 ש׳ 30 ד׳",
+                airline: "אל על LY 91 • Boeing 787 • ₪3,341",
+                note: "הכי זול מכל התאריכים באוגוסט! משאיר 20 לילות מלאים ביפן."
+              },
+              {
+                cls: "mid-vn",
+                label: "טיסה 2 • ישיר מפוקואוקה להאנוי",
+                date: "שלישי, 7 בספטמבר 2027",
+                from: "FUK", fromCity: "פוקואוקה (קיושו)", dep: "08:55",
+                to: "HAN", toCity: "האנוי (וייטנאם)", arr: "11:25",
+                dur: "4 ש׳ 30 ד׳",
+                airline: "Vietjet Air VJ 959 • ₪548 (או Vietnam Airlines ב-₪878)",
+                note: "נותן שבוע מדויק בצפון וייטנאם (האנוי + האלונג ביי + נין בין + סאפה / הא ג׳יאנג מקוצר)."
+              },
+              {
+                cls: "ret-vn",
+                label: "טיסה 3 • חזור ישיר מהאנוי לישראל",
+                date: "שלישי, 14 בספטמבר 2027",
+                from: "HAN", fromCity: "האנוי (Noi Bai)", dep: "18:35",
+                to: "TLV", toCity: "תל אביב (נתב״ג)", arr: "03:15 (+1)",
+                dur: "12 ש׳ 40 ד׳",
+                airline: "ארקיע IZ 596 • ₪2,593",
+                note: "טיסה ישירה חזרה לנתב״ג ללא עצירות ביניים."
+              }
+            ]
+          },
+          {
+            id: "vn_extended",
+            tabTitle: "🗓️ דיל VN-3: חמישי 16.9 (37 לילות / 30 לילות)",
+            tabPrice: "~₪6,868",
+            tabSub: "10.8 (או 17.8 ב-₪6,482) – 16.9 • חזרה בחמישי בערב!",
+            bannerTitle: "אופציית החזרה של חמישי 16.9 — נחיתה בשישי בבוקר לסופ״ש בארץ!",
+            bannerBody: "אותו מחיר בדיוק כמו 14.9! יתרון ענק לחוזרים לעבודה/לימודים: <strong>נוחתים בשישי 17.9 ב-03:15 לפנות בוקר ויש לכם את כל הסופ״ש להתאושש מג׳ט לג!</strong>",
+            total: "₪6,868",
+            breakdown: "(או ₪6,482 ביציאה ב-17.8 • כולל 9 לילות בווייטנאם מ-7.9)",
+            tickets: [
+              {
+                cls: "",
+                label: "טיסה 1 • הלוך ישיר לטוקיו",
+                date: "שלישי, 10.8 (או 17.8 ב-₪3,341)",
+                from: "TLV", fromCity: "תל אביב (נתב״ג)", dep: "19:45",
+                to: "NRT", toCity: "טוקיו נריטה", arr: "13:15 (+1)",
+                dur: "11 ש׳ 30 ד׳",
+                airline: "אל על LY 91 • Boeing 787 • ₪3,727 (17.8: ₪3,341)",
+                note: "גמישות מלאה בין 37 לילות (יציאה 10.8) ל-30 לילות (יציאה 17.8)."
+              },
+              {
+                cls: "mid-vn",
+                label: "טיסה 2 • ישיר מפוקואוקה להאנוי",
+                date: "שלישי, 7 בספטמבר 2027",
+                from: "FUK", fromCity: "פוקואוקה (קיושו)", dep: "08:55",
+                to: "HAN", toCity: "האנוי (וייטנאם)", arr: "11:25",
+                dur: "4 ש׳ 30 ד׳",
+                airline: "Vietjet Air VJ 959 • ₪548 (או Vietnam Airlines ב-₪878)",
+                note: "נותן 9 לילות מושלמים בצפון וייטנאם (7.9 עד 16.9) + זמן אקסטרה ביפן (נגסאקי / אוקינאווה)!"
+              },
+              {
+                cls: "ret-vn",
+                label: "טיסה 3 • חזור ישיר בחמישי → נחיתה בשישי!",
+                date: "חמישי, 16 בספטמבר 2027",
+                from: "HAN", fromCity: "האנוי (Noi Bai)", dep: "18:35",
+                to: "TLV", toCity: "תל אביב (נתב״ג)", arr: "03:15 (+1)",
+                dur: "12 ש׳ 40 ד׳",
+                airline: "ארקיע IZ 596 (Airbus A330) • ₪2,593",
+                note: "תאריך מעולה: נוחתים בשישי לפנות בוקר — סופ״ש שלם למנוחה בבית!"
+              }
+            ]
+          }
+        ]
+      }
+    };
+
+    let activeFlightCountry = "thailand";
+    let activeDealIndex = 0;
+
+    function switchFlightCountry(country) {
+      activeFlightCountry = country;
+      activeDealIndex = 0;
+      document.getElementById("btnCountryTH").className = "country-btn" + (country === "thailand" ? " active-th" : "");
+      document.getElementById("btnCountryVN").className = "country-btn" + (country === "vietnam" ? " active-vn" : "");
+      renderDealTabs();
+      renderDeal();
+    }
+
+    function renderDealTabs() {
+      const group = dealsByCountry[activeFlightCountry];
+      const isVN = activeFlightCountry === "vietnam";
+      document.getElementById("dealTabs").innerHTML = group.deals.map((d, idx) => `
+        <button class="deal-tab ${idx === activeDealIndex ? ('active' + (isVN ? ' vn-active' : '')) : ''}" onclick="selectDealIndex(${idx})">
+          <div class="deal-tab-title">
+            <span>${d.tabTitle}</span>
+            <span class="deal-tab-price">${d.tabPrice}</span>
+          </div>
+          <div class="deal-tab-sub">${d.tabSub}</div>
+        </button>
+      `).join("");
+    }
+
+    function selectDealIndex(idx) {
+      activeDealIndex = idx;
+      renderDealTabs();
+      renderDeal();
+    }
+
+    function renderDeal() {
+      const group = dealsByCountry[activeFlightCountry];
+      const d = group.deals[activeDealIndex];
+      document.getElementById("boardingWrap").innerHTML = d.tickets.map(t => `
+        <div class="ticket">
+          <div class="ticket-top ${t.cls}">
+            <span>${t.label}</span>
+            <span>${t.date}</span>
+          </div>
+          <div class="ticket-body">
+            <div class="flight-route">
+              <div>
+                <div class="airport-code">${t.from}</div>
+                <div class="airport-time">${t.dep}</div>
+                <div class="airport-city">${t.fromCity}</div>
+              </div>
+              <div class="flight-line">
+                <div class="direct-badge">ישיר • ללא עצירות</div>
+                <div style="margin-top:4px;">${t.dur}</div>
+              </div>
+              <div style="text-align:right;">
+                <div class="airport-code">${t.to}</div>
+                <div class="airport-time">${t.arr}</div>
+                <div class="airport-city">${t.toCity}</div>
+              </div>
+            </div>
+            <div class="ticket-meta">
+              <div><strong>✈️ ${t.airline}</strong></div>
+              <div>💡 ${t.note}</div>
+            </div>
+          </div>
+        </div>
+      `).join("");
+
+      const banner = document.getElementById("savingsBanner");
+      banner.className = "savings-banner " + group.bannerClass;
+      banner.innerHTML = `
+        <div style="max-width:740px;">
+          <div style="font-size:0.86rem; opacity:0.86;">${d.bannerTitle}</div>
+          <div style="font-size:1.08rem; font-weight:800; margin-top:4px;">${d.bannerBody}</div>
+        </div>
+        <div style="text-align:left; min-width:190px;">
+          <div style="font-size:0.82rem; opacity:0.85;">סה״כ לכל 3 הטיסות הישירות</div>
+          <div style="font-size:1.9rem; font-weight:900; color:#FFD166; line-height:1.1;">${d.total}</div>
+          <div style="font-size:0.78rem; opacity:0.82;">${d.breakdown}</div>
+        </div>
+      `;
+    }
+
+    // ====== Full Itinerary Data (Japan Shared 24 Days + Thailand 9 Days + Vietnam 11 Days) ======
+    const itinerary = [
+      // TOKYO (6 nights: Aug 11 - Aug 17)
+      {
+        id: "d1", day: 1, date: "ד׳ 11.8", region: "tokyo",
+        title: "נחיתה בטוקיו — וולקאם לשינג׳וקו!",
+        summary: "נחיתה בנריטה ב-13:15 (מהטיסה שיצאה ב-10.8 בערב). הגעה למרכז העיר והיכרות ראשונה עם הניאון המטורף של טוקיו.",
+        places: ["רכבת Narita Express / Skyliner", "רובע Shinjuku", "סמטאות Omoide Yokocho", "שלט ה-3D החתול & ראש גודזילה", "תצפית חינמית בבניין העירייה (Tokyo Met Gov)", "סמטאות Golden Gai בערב"],
+        transit: "✈️ נחיתה ב-NRT 13:15 → רכבת ישירה למרכז טוקיו (~60 דק׳)"
+      },
+      {
+        id: "d2", day: 2, date: "ה׳ 12.8", region: "tokyo",
+        title: "מערב טוקיו: מהיער השקט ועד שיבויה בשקיעה",
+        summary: "יום קלאסי שמחבר בין השקט של מקדש ענק ביער לבין הרחובות הכי אופנתיים וצפופים בעולם.",
+        places: ["מקדש Meiji Jingu ביער יויוגי", "רחוב Takeshita בהאראג׳וקו", "Cat Street & אומוטסנדו", "מעבר החצייה של שיבויה & פסל האצ׳יקו", "תצפית Shibuya Sky (בשקיעה!)", "Center Gai & Shibuya Parco (נינטנדו/פוקימון)"],
+        transit: "🚇 הכל בקו Yamanote — הליכה קצרה בין האראג׳וקו לשיבויה"
+      },
+      {
+        id: "d3", day: 3, date: "ו׳ 13.8", region: "tokyo",
+        title: "טוקיו המסורתית + בירת האנימה והגיימינג",
+        summary: "שילוב מטורף בין טוקיו העתיקה לבין גן העדן של הגיימינג, המנגה והגאדג׳טים.",
+        places: ["מקדש Senso-ji באסקוסה", "שדרת Nakamise-dori", "מגדל Tokyo Skytree ונהר הסומידה", "פארק אואנו & שוק Ameyoko", "רובע Akihabara (ארקיידים, רטרו, מנגה ואלקטרוניקה)", "מקדש Kanda Myojin"],
+        transit: "🚇 מטרו Ginza Line / Yamanote"
+      },
+      {
+        id: "d4", day: 4, date: "ש׳ 14.8", region: "tokyo",
+        title: "אמנות דיגיטלית, המפרץ וטוקיו היוקרתית",
+        summary: "יום שכולו חוויות עתידניות, אמנות תלת-ממדית, גורדי שחקים ומגדל טוקיו המואר.",
+        places: ["שוק צוקיג׳י החיצוני (Tsukiji Outer Market)", "מוזיאון teamLab Planets (או Borderless ב-Azabudai Hills)", "האי העתידני Odaiba & פסל ה-Unicorn Gundam הענק", "רובע Ginza (רחוב השופינג היוקרתי)", "מגדל Tokyo Tower & פארק Shiba בערב"],
+        transit: "🚝 קו Yurikamome (מונורייל אוטומטי מעל הגשר לאודאיבה!)"
+      },
+      {
+        id: "d5", day: 5, date: "א׳ 15.8", region: "tokyo",
+        title: "יום טיול מחוץ לטוקיו: האקונה & הר פוג׳י (או ניקו)",
+        summary: "יום שלם של טבע ונופים מחוץ למטרופולין — בוחרים את האופציה שהכי מדברת לחבר׳ה.",
+        places: ["אופציה א׳: האקונה — אגם אשי & ספינת הפיראטים", "שער הטורי האדום במים (Hakone Shrine)", "עמק הגעש Owakudani ברכבל", "מוזיאון האמנות הפתוח Hakone Open-Air", "אופציה ב׳: ניקו (מקדש Toshogu המוזהב ומפל Kegon)", "אופציה ג׳: קמקורה והבודהא הגדול + האי אנושימה"],
+        transit: "🚆 רכבת Romancecar משינג׳וקו (~85 דק׳)"
+      },
+      {
+        id: "d6", day: 6, date: "ב׳ 16.8", region: "tokyo",
+        title: "השכונות המגניבות, וינטג׳ וסגירת פינות בטוקיו",
+        summary: "יום משוחרר לשכונות הפחות תיירותיות והכי מגניבות בטוקיו — או חצי יום ליוקוהמה.",
+        places: ["שכונת Shimokitazawa (חנויות וינטג׳ ואינדי)", "קניון הרטרו Nakano Broadway", "גני הארמון הקיסרי (Imperial Palace East Gardens)", "שכונת Yanaka Ginza (טוקיו הישנה)", "אופציה: חצי יום נמל יוקוהמה & צ׳יינהטאון", "ערב אחרון ברופונגי או שיבויה"],
+        transit: "🧳 טיפ: שולחים בערב את המזוודות הגדולות לקיוטו ב-Takkyubin!"
+      },
+
+      // KYOTO (5 nights: Aug 17 - Aug 22)
+      {
+        id: "d7", day: 7, date: "ג׳ 17.8", region: "kyoto",
+        title: "שינקנסן לקיוטו — סמטאות העץ ורובע הגיישות",
+        summary: "עולים על הרכבת המהירה ביותר ביפן (שבו במושב ימין לנוף הר פוג׳י!) ונוחתים בלב יפן העתיקה.",
+        places: ["נסיעת Shinkansen (רכבת הקליע)", "מקדש Kiyomizu-dera על עמודי עץ", "סמטאות Ninenzaka & Sannenzaka", "פגודת Yasaka (הצילום האיקוני של קיוטו)", "רובע הגיישות Gion (רחוב Hanamikoji)", "סמטת Pontocho לאורך הנהר בערב"],
+        transit: "🚄 Shinkansen Nozomi טוקיו → קיוטו (2 ש׳ 15 ד׳)"
+      },
+      {
+        id: "d8", day: 8, date: "ד׳ 18.8", region: "kyoto",
+        title: "אלפי השערים האדומים & לב קיוטו ההיסטורית",
+        summary: "מתחילים מוקדם בבוקר באתר הכי מפורסם ביפן לפני העומס, וממשיכים לטירות ושווקים.",
+        places: ["Fushimi Inari Taisha (מסלול 10,000 השערים האדומים)", "מקדש Tofuku-ji וגני הזן", "שוק Nishiki (המטבח של קיוטו)", "טירת Nijo (רצפות ״הזמיר״ החורקות נגד מתנקשים)", "רובע Kawaramachi & גדות נהר קאמו"],
+        transit: "🚆 קו JR Nara — 5 דקות מתחנת קיוטו לפושימי אינארי"
+      },
+      {
+        id: "d9", day: 9, date: "ה׳ 19.8", region: "kyoto",
+        title: "ארשיאמה: יער הבמבוק, קופים ומקדש הזהב",
+        summary: "יום קסום במערב וצפון קיוטו, כולל מקדש נדיר עם 1,200 פסלי אבן מכוסי טחב שרוב התיירים מפספסים.",
+        places: ["יער הבמבוק Arashiyama (מוקדם בבוקר)", "מקדש Tenryu-ji & גשר Togetsukyo", "פארק הקופים Iwatayama (תצפית מטורפת)", "★ Otagi Nenbutsu-ji (1,200 פסלי אבן נדירים ביער)", "מקדש הזהב Kinkaku-ji", "גן האבנים Ryoan-ji"],
+        rare: ["★ Otagi Nenbutsu-ji (1,200 פסלי אבן נדירים ביער)"],
+        transit: "🚆 קו JR San-in לארשיאמה"
+      },
+      {
+        id: "d10", day: 10, date: "ו׳ 20.8", region: "kyoto",
+        title: "יום טיול לנארה (פארק הצבאים) + אוג׳י (עיר המאצ׳ה)",
+        summary: "שתי ערים עתיקות צמודות לקיוטו ביום אחד קליל ומרהיב.",
+        places: ["פארק נארה (מעל 1,000 צבאים חופשיים שקדים קידה!)", "מקדש Todai-ji (פסל הבודהה הענק מברונזה)", "מקדש Kasuga Taisha (יער של 3,000 פנסי אבן)", "רובע Naramachi העתיק", "עצירה באוג׳י (Uji): מקדש Byodoin & שדרת המאצ׳ה"],
+        transit: "🚆 רכבת ישירה מקיוטו לנארה (~45 דק׳), אוג׳י בדיוק על אותו קו!"
+      },
+      {
+        id: "d11", day: 11, date: "ש׳ 21.8", region: "kyoto",
+        title: "שביל הפילוסופים + מסלול ההרים הסודי קוראמה–קיבונה",
+        summary: "בוקר בגנים המזרחיים של קיוטו, ואחר צהריים קריר ביער הארזים ההררי שמעל העיר.",
+        places: ["מקדש הכסף Ginkaku-ji", "שביל הפילוסופים (Philosopher's Path)", "מקדש Nanzen-ji ואמת המים העתיקה", "★ מסלול ההליכה ביער מ-Kurama ל-Kibune", "★ מקדש Kifune והפנסים האדומים על המדרגות בהר"],
+        rare: ["★ מסלול ההליכה ביער מ-Kurama ל-Kibune", "★ מקדש Kifune והפנסים האדומים על המדרגות בהר"],
+        transit: "🚆 רכבת נופית Eizan Railway צפונה להרים (30 דק׳)"
+      },
+
+      // OSAKA (3 nights: Aug 22 - Aug 25)
+      {
+        id: "d12", day: 12, date: "א׳ 22.8", region: "osaka",
+        title: "מעבר לאוסקה — הטירה, שוק קורומון וטירוף דוטונבורי",
+        summary: "חצי שעה רכבת מקיוטו ואתם בבירת האנרגיה, שלטי הניאון וחיי הלילה של יפן.",
+        places: ["טירת אוסקה (Osaka Castle) והפארק", "שוק Kuromon Ichiba", "שדרת Shinsaibashi & שכונת Amerikamura", "תעלת Dotonbori ושלט ה-Glico Man בלילה", "שייט קצר בתעלה (Tombori River Cruise)"],
+        transit: "🚆 רכבת Special Rapid קיוטו → אוסקה (29 דק׳)"
+      },
+      {
+        id: "d13", day: 13, date: "ב׳ 23.8", region: "osaka",
+        title: "אדרנלין או סמוראים: Universal Studios Japan או הימג׳י",
+        summary: "יום לבחירת החבר׳ה — פארק השעשועים הכי טוב באסיה או טירת הסמוראים המרשימה ביותר ביפן.",
+        places: ["אופציה א׳: Universal Studios Japan — Super Nintendo World!", "עולם הארי פוטר & Donkey Kong Country (USJ)", "אופציה ב׳: טירת Himeji המקורית (״האנפה הלבנה״)", "גן Koko-en ליד הימג׳י", "נמל קובה (Kobe Harborland) ותצפית הר Rokko בלילה"],
+        transit: "🚆 15 דק׳ ל-USJ, או 30 דק׳ בשינקנסן להימג׳י"
+      },
+      {
+        id: "d14", day: 14, date: "ג׳ 24.8", region: "osaka",
+        title: "אוסקה המטורפת: ראש האריה, מקדש הדארומה ושינסקאי",
+        summary: "יום שמשלב את האתרים הכי ייחודיים ופוטוגניים באוסקה — כולל מקדש אלפי בובות הדארומה בהרים.",
+        places: ["★ מקדש Katsuo-ji (אלפי בובות דארומה אדומות בהרים!)", "מקדש Namba Yasaka (במת ראש האריה הענקית)", "רובע הרטרו Shinsekai ומגדל Tsutenkaku", "רובע הגיקים Den Den Town", "תצפית Umeda Sky Building (הגשר הצף באוויר!)"],
+        rare: ["★ מקדש Katsuo-ji (אלפי בובות דארומה אדומות בהרים!)"],
+        transit: "🚇 מטרו + אוטובוס קצר ל-Katsuo-ji"
+      },
+
+      // SOUTHERN JAPAN — RARE ROUTE (10 nights: Aug 25 - Sep 4)
+      {
+        id: "d15", day: 15, date: "ד׳ 25.8", region: "south",
+        title: "שער הדרום: הירושימה והאי הקדוש מיאג׳ימה",
+        summary: "מתחילים את המסע דרומה! בבוקר היסטוריה מטלטלת בהירושימה, ואחר הצהריים מעבורת לאחד האיים היפים ביפן.",
+        places: ["פארק השלום & כיפת הפצצה (A-Bomb Dome)", "מוזיאון השלום של הירושימה", "מעבורת לאי Miyajima", "שער הטורי הצף של Itsukushima Shrine (שפל וגאות!)", "רכבל להר Misen (תצפית מטורפת על הים הפנימי)"],
+        transit: "🚄 Shinkansen אוסקה → הירושימה (1 ש׳ 25 ד׳) + מעבורת 10 דק׳ למיאג׳ימה"
+      },
+      {
+        id: "d16", day: 16, date: "ה׳ 26.8", region: "south",
+        title: "כניסה לאי קיושו: פוקואוקה והבודהה השוכב ביער",
+        summary: "מגיעים לדרום יפן האמיתי! ביקור באחד המקדשים הכי נדירים ולא מתוירים במדינה וערב באווירת דוכני הרחוב על הנהר.",
+        places: ["★ מקדש Nanzoin (פסל הבודהה השוכב מברונזה הגדול בעולם!)", "פארק Ohori והגן היפני", "מגדל Fukuoka & חוף Momochi", "Canal City Hakata", "דוכני ה-Yatai האייקוניים לאורך נהר Nakasu בלילה"],
+        rare: ["★ מקדש Nanzoin (פסל הבודהה השוכב מברונזה הגדול בעולם!)"],
+        transit: "🚄 Shinkansen הירושימה → Hakata/Fukuoka (שעה אחת!)"
+      },
+      {
+        id: "d17", day: 17, date: "ו׳ 27.8", region: "south",
+        title: "הר הגעש אסו 🌋 ← לינה בכפר הסודי קורוקאווה אונסן",
+        summary: "אוספים רכב שכור ויוצאים לרואד-טריפ הכי יפה ביפן דרך כביש Yamanami, לוע געשי מעשן וכפר מעיינות עתיק בעמק מיוער.",
+        places: ["נסיעה בדרך הנופית Yamanami Highway", "★ תצפית Daikanbo (פנורמת 360° על הקלדרה)", "★ לוע הר הגעש Nakadake (אגם טורקיז מעשן!)", "מישור Kusasenri (ירוק אינסופי עם סוסים)", "★ כפר Kurokawa Onsen (דילוג מעיינות חמים בטבע ובמערות)"],
+        rare: ["★ תצפית Daikanbo (פנורמת 360° על הקלדרה)", "★ לוע הר הגעש Nakadake (אגם טורקיז מעשן!)", "★ כפר Kurokawa Onsen (דילוג מעיינות חמים בטבע ובמערות)"],
+        transit: "🚗 השכרת רכב מפוקואוקה (או קומאמוטו) — ~2.5 שעות נסיעה מדהימה"
+      },
+      {
+        id: "d18", day: 18, date: "ש׳ 28.8", region: "south",
+        title: "קניון טאקצ׳יהו המיתולוגי 🛶 ← דרומה לקגושימה",
+        summary: "אחד הימים הכי מטורפים בטיול: שייט סירות משוטים בין מצוקי בזלת מתחת למפל, ואז נסיעה דרומה אל מול הר הגעש סאקוראג׳ימה.",
+        places: ["★ קניון Takachiho Gorge (סירת משוטים מתחת למפל Manai!)", "★ מקדש Amano Iwato & מערת אבני המשאלות Amanoyasugawara", "גשר Takachiho העצום", "הגעה לקגושימה — ״נאפולי של יפן״ מול הר הגעש", "טיילת Dolphin Port ושכונת Tenmonkan בערב"],
+        rare: ["★ קניון Takachiho Gorge (סירת משוטים מתחת למפל Manai!)", "★ מקדש Amano Iwato & מערת אבני המשאלות Amanoyasugawara"],
+        transit: "🚗 מקורוקאווה → טאקצ׳יהו (1.5 ש׳) → קגושימה (~2.5 ש׳)"
+      },
+      {
+        id: "d19", day: 19, date: "א׳ 29.8", region: "south",
+        title: "הר הגעש הפעיל סאקוראג׳ימה + קבורת חול תרמי באיבוסוקי",
+        summary: "מתקרבים להר געש פעיל שמעשן מול העיניים, ואחר הצהריים חווים את אחד הספאים הכי נדירים בכדור הארץ.",
+        places: ["★ מעבורת אל הר הגעש הפעיל Sakurajima", "תצפית Yunohira & שבילי הלבה הקרושה", "גן הסמוראים Sengan-en (עם הר הגעש ברקע)", "★ חוף Ibusuki — Sunamushi Onsen (קבורת חול וולקני חם על שפת הים!)", "תצפית Shiroyama בשקיעה מעל קגושימה"],
+        rare: ["★ מעבורת אל הר הגעש הפעיל Sakurajima", "★ חוף Ibusuki — Sunamushi Onsen (קבורת חול וולקני חם על שפת הים!)"],
+        transit: "⛴️ מעבורת 15 דק׳ לסאקוראג׳ימה + נסיעה של שעה דרומה לאיבוסוקי"
+      },
+      {
+        id: "d20", day: 20, date: "ב׳ 30.8", region: "south",
+        title: "האי יאקושימה (יום 1) — יער ״הנסיכה מונונוקי״ ומעיין בים!",
+        summary: "יוצאים בספינת רחפת מהירה אל האי הכי מיסטי ונדיר ביפן. מומלץ לשכור רכב קטן בנמל של יאקושימה.",
+        places: ["★ שמורת Shiratani Unsuikyo (יער הטחב של הנסיכה מונונוקי!)", "תצפית Taiko-iwa (סלע הענק מעל צמרות היער)", "מפלי Senpiro-no-taki & Ohko-no-taki (מפל בגובה 88 מ׳)", "★ Hirauchi Kaichu Onsen (מעיין חם טבעי בתוך גלי האוקיינוס בשפל!)"],
+        rare: ["★ שמורת Shiratani Unsuikyo (יער הטחב של הנסיכה מונונוקי!)", "★ Hirauchi Kaichu Onsen (מעיין חם טבעי בתוך גלי האוקיינוס בשפל!)"],
+        transit: "🚤 ספינת Toppy Rocket מקגושימה ליאקושימה (2 שעות) — שלחו מזוודות קדימה!"
+      },
+      {
+        id: "d21", day: 21, date: "ג׳ 31.8", region: "south",
+        title: "האי יאקושימה (יום 2) — עצי הענק בני 7,000 שנה ודרך הקופים",
+        summary: "יום שלם בלב הטבע הבראשיתי של האי: בוחרים בין הטרק האגדי ל-Jomon Sugi או מסלול נוח יותר ביער הארזים.",
+        places: ["★ טרק Jomon Sugi + גזע Wilson's Stump בצורת לב (למיטיבי לכת)", "אופציה קלילה: יער Yakusugi Land (עצים בני 1,800–3,000 שנה!)", "★ כביש החוף המערבי Seibu Rindo (קופי מקאק וצבאים על הכביש!)", "חוף Nagata Inakahama (חוף הטלת צבי הים בשקיעה)"],
+        rare: ["★ טרק Jomon Sugi + גזע Wilson's Stump בצורת לב (למיטיבי לכת)", "★ כביש החוף המערבי Seibu Rindo (קופי מקאק וצבאים על הכביש!)"],
+        transit: "🚗 רכב קטן על האי (כביש מעגלי מרהיב מסביב ליאקושימה)"
+      },
+      {
+        id: "d22", day: 22, date: "ד׳ 1.9", region: "south",
+        title: "פיצול חכם: אוקינאווה (לתאילנד) או נגסאקי & אי הרפאים (לווייטנאם)!",
+        summary: "חוזרים מיאקושימה לקגושימה! במסלול תאילנד טסים ישיר לאוקינאווה; במסלול וייטנאם עולים צפונה לנגסאקי ואי הרפאים Gunkanjima כדי להמריא ישיר מפוקואוקה להאנוי.",
+        places: ["🇹🇭 תאילנד: טיסת פנים קגושימה → אוקינאווה + שדרת Kokusai-dori", "🇻🇳 וייטנאם: שינקנסן צפונה לנגסאקי (גן Glover + תצפית הר Inasa)", "🇻🇳 צ׳יינהטאון העתיקה של נגסאקי & פארק השלום", "שוק Makishi (אוקינאווה) או נמל Dejima ההיסטורי (נגסאקי)"],
+        transit: "✈️ תאילנד: קגושימה→אוקינאווה (1.5 ש׳) | 🚄 וייטנאם: קגושימה→נגסאקי (~2.5 ש׳)"
+      },
+      {
+        id: "d23", day: 23, date: "ה׳ 2.9", region: "south",
+        title: "איי קראמה וצבי הים (אוקינאווה) / אי הרפאים Gunkanjima (נגסאקי)",
+        summary: "יום שיא נוסף בדרום יפן — טורקיז טרופי באיי קראמה או שייט לאי הבטון הנטוש המפורסם בעולם.",
+        places: ["★ 🇹🇭 מעבורת לאי Zamami (איי קראמה) — צבע Kerama Blue!", "★ 🇹🇭 שנורקלינג ישיר עם צבי ים בחוף Ama Beach", "★ 🇻🇳 שייט לאי הרפאים Gunkanjima (Hashima Island — אתר UNESCO נדיר!)", "🇻🇳 חצי האי Shimabara או עיירת הקרמיקה Arita"],
+        rare: ["★ 🇹🇭 מעבורת לאי Zamami (איי קראמה) — צבע Kerama Blue!", "★ 🇹🇭 שנורקלינג ישיר עם צבי ים בחוף Ama Beach", "★ 🇻🇳 שייט לאי הרפאים Gunkanjima (Hashima Island — אתר UNESCO נדיר!)"],
+        transit: "⛴️ תאילנד: מעבורת 50 דק׳ מנאהה | 🚤 וייטנאם: שייט מנגסאקי (45 דק׳)"
+      },
+      {
+        id: "d24", day: 24, date: "ו׳ 3.9", region: "south",
+        title: "יום אחרון בדרום יפן: צפון אוקינאווה / מעיינות הגיהנום בפו → פוקואוקה",
+        summary: "סוגרים את פרק יפן בסטייל ומתמקמים ליד שדה התעופה לקראת הטיסה הישירה למחרת.",
+        places: ["🇹🇭 אקווריום Churaumi (כרישי לווייתן!), גשר Kouri & מנהרת Bise Fukugi", "🇹🇭 צוק Cape Manzamo & טירת Shuri", "★ 🇻🇳 מעיינות הגיהנום של בפו (Beppu Hells) או עיירת האמנים Yufuin", "🇻🇳 חזרה לפוקואוקה בערב (10 דק׳ משדה התעופה FUK!)"],
+        rare: ["★ 🇻🇳 מעיינות הגיהנום של בפו (Beppu Hells) או עיירת האמנים Yufuin"],
+        transit: "✈️ למחרת (4.9): ישיר OKA→DMK לתאילנד או ישיר FUK→HAN לווייטנאם!"
+      },
+
+      // THAILAND FINALE (8 nights: Sep 4 - Sep 12)
+      {
+        id: "th25", day: 25, date: "ש׳ 4.9", region: "thailand",
+        title: "🇹🇭 בוקר באוקינאווה ← טיסה ישירה לבנגקוק!",
+        summary: "מתעוררים בנחת, מבלים במרפסת הטרופית על המים ליד השדה, וב-16:05 ממריאים ישיר לבנגקוק!",
+        places: ["Senagajima Umikaji Terrace (״סנטוריני של אוקינאווה״ מול הים)", "טיסה ישירה OKA → DMK (16:05→18:35, ₪487!)", "ערב ראשון בבנגקוק: שוק הלילה Jodd Fairs", "טירוף האורות של צ׳יינהטאון (Yaowarat Road)"],
+        transit: "✈️ Thai AirAsia FD 241 ישיר: אוקינאווה → בנגקוק (4 ש׳ 30 ד׳)"
+      },
+      {
+        id: "th26", day: 26, date: "א׳ 5.9", region: "thailand",
+        title: "🇹🇭 בנגקוק הקלאסית + שוק סוף השבוע הגדול בעולם!",
+        summary: "נחתנו בשבת בכוונה — כדי שבראשון בבוקר תחוו את שוק צ׳אטוצ׳אק האגדי ואז את מקדשי הזהב של בנגקוק.",
+        places: ["שוק Chatuchak Weekend Market (15,000 דוכנים!)", "ארמון המלך (Grand Palace) & בודהה מאזמרגד", "מקדש Wat Pho (הבודהה השוכב המוזהב)", "מעבורת נהר אל Wat Arun (מקדש השחר) בשקיעה", "תצפית Mahanakhon SkyWalk (רצפת זכוכית בגובה 314 מ׳!)"],
+        transit: "🚤 סירות Chao Phraya Express + רכבת עילית BTS"
+      },
+      {
+        id: "th27", day: 27, date: "ב׳ 6.9", region: "thailand",
+        title: "🇹🇭 טיסה לאיי המפרץ (קוסמוי) — מתחיל מצב חופים! 🏝️",
+        summary: "עוזבים את העיר וטסים שעה אחת לאזור הכי יבש ושמשי של תאילנד בספטמבר: איי המפרץ!",
+        places: ["טיסה ישירה בנגקוק → קוסמוי", "חוף Silver Beach (Crystal Bay) או Chaweng", "מקדש Big Buddha & Wat Plai Laem", "כפר הדייגים Fisherman's Village בערב (Bophut)"],
+        transit: "✈️ טיסת פנים ישירה בנגקוק → קוסמוי (~1 ש׳ 10 ד׳)"
+      },
+      {
+        id: "th28", day: 28, date: "ג׳ 7.9", region: "thailand",
+        title: "🇹🇭 הפארק הימי אנג טונג — 42 איים ירוקים ולגונה נסתרת",
+        summary: "יום שייט בלתי נשכח באחד הנופים הימיים הכי יפים בדרום-מזרח אסיה.",
+        places: ["★ שייט ל-Ang Thong National Marine Park", "הלגונה הירוקה Talay Nai (Emerald Lake)", "קיאקים בין מערות וצוקי גיר בלב הים", "תצפית Wua Ta Lap (תצפית פנורמית על כל 42 האיים!)", "שנורקלינג וחופים מבודדים"],
+        rare: ["★ שייט ל-Ang Thong National Marine Park"],
+        transit: "⛵ ספידבוט מאורגן מקוסמוי / קופנגן"
+      },
+      {
+        id: "th29", day: 29, date: "ד׳ 8.9", region: "thailand",
+        title: "🇹🇭 מעבר לקופנגן — חופים סודיים, מפלים ושקיעות בג׳ונגל",
+        summary: "מעבורת קצרה של 30 דקות מקוסמוי אל קופנגן הפראית והמהממת.",
+        places: ["חופי הצפון הסודיים: Bottle Beach & Haad Yuan", "חוף Secret Beach (Haad Son) לשנורקלינג", "מפלי Phaeng & נקודת תצפית Dom Sila בג׳ונגל", "שקיעה איקונית ב-Zen Beach או Amsterdam Bar", "שוק הלילה Phantip ב-Thong Sala"],
+        transit: "⛴️ מעבורת מהירה קוסמוי → קופנגן (30 דק׳)"
+      },
+      {
+        id: "th30", day: 30, date: "ה׳ 9.9", region: "thailand",
+        title: "🇹🇭 קו טאו & קו נאנג יואן — גן העדן של השנורקלינג",
+        summary: "יום טיול (או לילה) לאי הצבים קו טאו ולשלושת האיים שמחוברים ברצועת חול לבן מפורסמת.",
+        places: ["★ האי Koh Nang Yuan (רצועת החול הלבנה ותצפית העל!)", "מפרץ Shark Bay (שנורקלינג עם צבי ים וכרישי שונית לא מזיקים)", "מפרץ Mango Bay / Hin Wong Bay", "חוף Sairee בשקיעה"],
+        rare: ["★ האי Koh Nang Yuan (רצועת החול הלבנה ותצפית העל!)"],
+        transit: "🚤 ספידבוט מקופנגן לקו טאו (~1 שעה)"
+      },
+      {
+        id: "th31", day: 31, date: "ו׳ 10.9", region: "thailand",
+        title: "🇹🇭 יום צ׳יל חופשי באיים — חופים, מסאז׳ים ומסיבת שקיעה",
+        summary: "יום בלי שום חובות אחרי חודש מטורף! נטענים באנרגיה, קטנועים על האי, חופים ריקים ושקיעה אחרונה.",
+        places: ["חוף Malibu Beach & Chaloklum", "תצפית Three Sixty Bar / Khao Ra", "מסאז׳ תאילנדי מול הים", "מסיבת שקיעה / בר חוף או ערב רגוע עם החבר׳ה"],
+        transit: "🛵 קטנועים או מוניות סונגטאו על האי"
+      },
+      {
+        id: "th32", day: 32, date: "ש׳ 11.9", region: "thailand",
+        title: "🇹🇭 חזרה לבנגקוק — קניות ענק, קניוני יוקרה וחיי לילה",
+        summary: "חוזרים לבנגקוק ליום וחצי של סגירת מתנות, שופינג במחירים מצחיקים וערב אחרון בלתי נשכח.",
+        places: ["קניון IconSiam (שוק צף מקורה + מזרקות על הנהר)", "קניון MBK Center (מתנות, מזכרות ובגדים בזול)", "Siam Paragon & CentralWorld", "רחוב Khao San Road או אזור Thonglor/Sukhumvit בלילה"],
+        transit: "✈️ חזרה מהאיים לבנגקוק בטיסה קצרה"
+      },
+      {
+        id: "th33", day: 33, date: "א׳ 12.9", region: "thailand",
+        title: "🇹🇭 יום אחרון בבנגקוק ← טיסה ישירה חזרה לישראל! 🇮🇱",
+        summary: "יום קליל בלי לחץ כי הטיסה הישירה יוצאת בחצות (23:55)! נוחתים בארץ בשני בבוקר ב-06:40.",
+        places: ["פארק Lumphini (לטאות כוח ענקיות מסתובבות חופשי!)", "קניון Terminal 21 (כל קומה מעוצבת כעיר אחרת בעולם)", "בית ג׳ים תומפסון או שוק הפרחים", "מסאז׳ תאילנדי אחרון לפני הטיסה", "🛫 23:55 אל על LY 82 ישיר BKK → TLV (נחיתה 06:40!)"],
+        transit: "✈️ אל על LY 82 ישיר (או LY 80 ב-20:00) — חזרה לנתב״ג!"
+      },
+
+      // VIETNAM FINALE (10 nights: Sep 4 - Sep 14 — Direct Arkia IZ 596!)
+      {
+        id: "vn25", day: 25, date: "ש׳ 4.9", region: "vietnam",
+        title: "🇻🇳 טיסה ישירה מפוקואוקה להאנוי — צלילה לרובע העתיק!",
+        summary: "ממריאים ב-08:55 ישיר מפוקואוקה ונוחתים כבר ב-11:25 בבוקר בהאנוי! חצי יום ראשון מלא באנרגיה מטורפת.",
+        places: ["טיסה ישירה FUK → HAN (08:55→11:25, ₪548!)", "הרובע העתיק של האנוי (36 רחובות בעלי המלאכה)", "אגם Hoan Kiem & מקדש Ngoc Son", "★ רחוב הרכבת המפורסם (Hanoi Train Street)", "רחוב הבירה Ta Hien & שוק הלילה של סופ״ש!"],
+        rare: ["★ רחוב הרכבת המפורסם (Hanoi Train Street)"],
+        transit: "✈️ Vietjet VJ 959 ישיר: פוקואוקה → האנוי (4 ש׳ 30 ד׳) • או Vietnam Airlines VN 357"
+      },
+      {
+        id: "vn26", day: 26, date: "א׳ 5.9", region: "vietnam",
+        title: "🇻🇳 האנוי ההיסטורית: מקדשים, בתי כלא ואגם המערב",
+        summary: "יום שלם להכיר את התרבות, ההיסטוריה המטלטלת ובתי הקפה המטורפים של בירת וייטנאם.",
+        places: ["מקדש הספרות (Temple of Literature — האוניברסיטה הראשונה מ-1070)", "מתחם הו צ׳י מין & פגודת העמוד האחד", "כלא Hoa Lo (״האנוי הילטון״)", "אגם West Lake & פגודת Tran Quoc בשקיעה", "מופע תיאטרון בובות מים מסורתי & גג קפה ביצה מול האגם"],
+        transit: "🚕 מוניות Grab זולות בטירוף (₪5–₪12 לנסיעה!)"
+      },
+      {
+        id: "vn27", day: 27, date: "ב׳ 6.9", region: "vietnam",
+        title: "🇻🇳 קרוז לילה ב-Lan Ha Bay & Ha Long Bay (יום 1)",
+        summary: "עולים על ספינת בוטיק ליומיים בין אלפי צוקי הגיר האדירים שיוצאים מהים — בגזרת Lan Ha השקטה והיפה יותר!",
+        places: ["★ הפלגת לילה ב-Lan Ha Bay / Ha Long Bay (אתר UNESCO)", "קיאקים בתוך מערות הים Dark & Bright Cave", "קפיצות ושחייה בלב הלגונה מהסיפון", "מסיבת שקיעה על הגג מול הצוקים", "דייג דיונונים לילי ולינה במים"],
+        rare: ["★ הפלגת לילה ב-Lan Ha Bay / Ha Long Bay (אתר UNESCO)"],
+        transit: "🚐 שאטל VIP מהאנוי לנמל Hai Phong / Tuan Chau (~2.5 ש׳)"
+      },
+      {
+        id: "vn28", day: 28, date: "ג׳ 7.9", region: "vietnam",
+        title: "🇻🇳 בוקר במפרץ ← העברה ישירה לנין בין (״האלונג ביי ביבשה״)",
+        summary: "מתעוררים לנוף הצוקים מהמיטה, עוד שיט קצר במערות — וממשיכים ישר דרומה אל שדות האורז והמצוקים של נין בין.",
+        places: ["זריחה וטאי-צ׳י על סיפון הספינה", "שייט במערות / כפר הדייגים הצף", "נסיעה ישירה מהמפרץ אל נין בין (Tam Coc)", "רכיבה רגועה על אופניים בין שדות אורז וצוקי גיר בשקיעה"],
+        transit: "🚐 הסעה ישירה מהנמל לנין בין (~3 שעות, חוסך חזרה להאנוי!)"
+      },
+      {
+        id: "vn29", day: 29, date: "ד׳ 8.9", region: "vietnam",
+        title: "🇻🇳 נין בין: מערות הנהר Trang An & פסגת הדרקון Hang Mua",
+        summary: "אחד הימים הכי פוטוגניים בכל דרום-מזרח אסיה — נהרות טורקיז, 9 מערות טבעיות ודרקון אבן על פסגת הר.",
+        places: ["★ שייט סירות משוטים בשמורת Trang An (9 מערות נהר + אתר קינג קונג!)", "★ טיפוס 500 מדרגות אל תצפית הדרקון Hang Mua (Mua Cave)", "מקדש המערה Bich Dong Pagoda", "הבירה העתיקה Hoa Lu", "נסיעה צפונה בערב (אוטובוס סליפר VIP) להא ג׳יאנג או סאפה!"],
+        rare: ["★ שייט סירות משוטים בשמורת Trang An (9 מערות נהר + אתר קינג קונג!)", "★ טיפוס 500 מדרגות אל תצפית הדרקון Hang Mua (Mua Cave)"],
+        transit: "🚌 אוטובוס קבינות סליפר VIP לילה ישיר מנין בין להא ג׳יאנג / סאפה"
+      },
+      {
+        id: "vn30", day: 30, date: "ה׳ 9.9", region: "vietnam",
+        title: "🇻🇳 ההרים של הצפון (יום 1): פתיחת Ha Giang Loop (או סאפה!)",
+        summary: "מתחילים את גולת הכותרת של וייטנאם — בדיוק בעונת קציר האורז הזהוב! בוחרים בין הא ג׳יאנג לופ המטורף לבין סאפה.",
+        places: ["★ הא ג׳יאנג: שער השמיים Quan Ba Heaven Gate & הר הפיות", "★ עמק האורנים Yen Minh & טרסות האורז הזהובות", "חלופת סאפה: רכבל לפסגת Fansipan (3,143 מ׳ — גג הודו-סין!)", "חלופת סאפה: כפר Cat Cat ומפלי הכסף"],
+        rare: ["★ הא ג׳יאנג: שער השמיים Quan Ba Heaven Gate & הר הפיות", "★ עמק האורנים Yen Minh & טרסות האורז הזהובות"],
+        transit: "🏍️ Easy Rider (נהג מקומי מנוסה) או נהיגה עצמית בקבוצת חברים!"
+      },
+      {
+        id: "vn31", day: 31, date: "ו׳ 10.9", region: "vietnam",
+        title: "🇻🇳 ההרים של הצפון (יום 2): רמת Dong Van וגבול סין",
+        summary: "נסיעה בפיתולים דרמטיים בין מצוקים אימתניים, כפרי שבט ההמונג והנקודה הכי צפונית בווייטנאם.",
+        places: ["★ מעבר הפיתולים האגדי Tham Ma Pass", "ארמון מלך ההמונג (Hmong King's Palace)", "★ מגדל הדגל Lung Cu (גבול סין — הנקודה הצפונית בווייטנאם)", "העיר העתיקה Dong Van בערב", "חלופת סאפה: טרק יום מלא בעמק Muong Hoa (טרסות זהב ב-Lao Chai & Ta Van!)"],
+        rare: ["★ מעבר הפיתולים האגדי Tham Ma Pass", "★ מגדל הדגל Lung Cu (גבול סין — הנקודה הצפונית בווייטנאם)"],
+        transit: "🏍️ 100% נופים בלתי פוסקים — הקטע הכי פראי בווייטנאם"
+      },
+      {
+        id: "vn32", day: 32, date: "ש׳ 11.9", region: "vietnam",
+        title: "🇻🇳 ההרים של הצפון (יום 3): מעבר Ma Pi Leng & קניון Nho Que",
+        summary: "יום מטורף שלא תשכחו בחיים: אחד הכבישים היפים בעולם, שייט בקניון האמרלד העמוק באסיה ולינה בכפר מפלים.",
+        places: ["★ מעבר ההרים Ma Pi Leng Pass + שביל הצוק Sky Path", "★ שייט בנהר Nho Que בתוך קניון Tu San העצום!", "הכפר הציורי Du Gia בלב ההרים הירוקים", "חלופת סאפה: טרסות Mu Cang Chai / גשר הזכוכית Rong May"],
+        rare: ["★ מעבר ההרים Ma Pi Leng Pass + שביל הצוק Sky Path", "★ שייט בנהר Nho Que בתוך קניון Tu San העצום!"],
+        transit: "🏍️ + ⛵ שייט של שעה בקניון Nho Que"
+      },
+      {
+        id: "vn33", day: 33, date: "א׳ 12.9", region: "vietnam",
+        title: "🇻🇳 מפלי Du Gia ← חזרה להאנוי בערב",
+        summary: "קפיצה מרעננת למפל Du Gia בבוקר, סיום הלופ דרך כפר האריגה Lung Tam וחזרה נינוחה לבירה.",
+        places: ["★ שחייה במפל Du Gia Waterfall", "כפר האריגה המסורתי Lung Tam", "סיום הלופ בעיר הא ג׳יאנג", "לימוזין ואן VIP חזרה להאנוי (~6 שעות)"],
+        rare: ["★ שחייה במפל Du Gia Waterfall"],
+        transit: "🚐 לימוזין ואן VIP מרווח (כורסאות מסאז׳) חזרה להאנוי"
+      },
+      {
+        id: "vn34", day: 34, date: "ב׳ 13.9", region: "vietnam",
+        title: "🇻🇳 כפר הקטורת הצבעוני + קניות, ספא וערב פרידה בהאנוי",
+        summary: "יום התאוששות כיפי אחרי ההרים — אתר צילום נדיר בבוקר, ושופינג מטורף בזול ברובע העתיק.",
+        places: ["★ כפר הקטורת Quang Phu Cau (אלפי אלומות קטורת אדומות!)", "שוק Dong Xuan & חנויות ציוד הטיולים/בגדים של האנוי", "הרובע הצרפתי & בית האופרה של האנוי", "ספא ומסאז׳ וייטנאמי מפנק & ארוחת פרידה לחבר׳ה"],
+        rare: ["★ כפר הקטורת Quang Phu Cau (אלפי אלומות קטורת אדומות!)"],
+        transit: "🚕 שעה נסיעה מהאנוי לכפר הקטורת ובחזרה"
+      },
+      {
+        id: "vn35", day: 35, date: "ג׳ 14.9", region: "vietnam",
+        title: "🇻🇳 בוקר אחרון בהאנוי ← טיסה ישירה חזרה לישראל! 🇮🇱",
+        summary: "הטיסה הישירה של ארקיע יוצאת ב-18:35 — יש לכם בוקר וצהריים שלמים לקפה, מזכרות אחרונות וטיול נינוח.",
+        places: ["קתדרלת St. Joseph's & שדרות הקפה של הרובע העתיק", "מזכרות אחרונות (קפה וייטנאמי, משי, תיקים)", "יציאה רגועה לשדה התעופה Noi Bai (~45 דק׳)", "🛫 18:35 ארקיע IZ 596 ישיר HAN → TLV (נחיתה 03:15!)"],
+        transit: "✈️ ארקיע IZ 596 ישיר (12 ש׳ 40 ד׳) — אפשרות זהה גם בחמישי 16.9!"
+      }
+    ];
+
+    // ====== Favorites & Filtering ======
+    const STORAGE_KEY = "jp_sea_2027_favs_v2";
+    let favorites = new Set(JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]"));
+    let currentFilter = "all_th";
+    let favOnly = false;
+
+    function saveFavs() {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify([...favorites]));
+      document.getElementById("favCount").textContent = favorites.size;
+    }
+
+    function toggleFav(id) {
+      if (favorites.has(id)) favorites.delete(id);
+      else favorites.add(id);
+      saveFavs();
+      renderItinerary();
+    }
+
+    function toggleFavOnly() {
+      favOnly = !favOnly;
+      const btn = document.getElementById("favFilterBtn");
+      btn.style.background = favOnly ? "var(--gold)" : "var(--gold-soft)";
+      btn.style.color = favOnly ? "#fff" : "var(--gold)";
+      renderItinerary();
+    }
+
+    function filterRegion(filter) {
+      currentFilter = filter;
+      favOnly = false;
+      const favBtn = document.getElementById("favFilterBtn");
+      favBtn.style.background = "var(--gold-soft)";
+      favBtn.style.color = "var(--gold)";
+      document.querySelectorAll("#regionPills .pill-btn").forEach(b => {
+        b.classList.toggle("active", b.dataset.filter === filter);
+      });
+      renderItinerary();
+    }
+
+    function renderItinerary() {
+      const grid = document.getElementById("daysGrid");
+      const items = itinerary.filter(d => {
+        if (favOnly) return favorites.has(d.id);
+        if (currentFilter === "all_th") return d.region !== "vietnam";
+        if (currentFilter === "all_vn") return d.region !== "thailand";
+        return d.region === currentFilter;
+      });
+
+      if (!items.length) {
+        grid.innerHTML = `<div class="card" style="text-align:center; color:var(--ink-muted);">עוד לא סימנת ימים כ״⭐ חובה״ — לחץ על הכפתור בכל יום שאהבת כדי לשמור אותו כאן!</div>`;
+        return;
+      }
+
+      grid.innerHTML = items.map(d => {
+        const isStarred = favorites.has(d.id);
+        const rareSet = new Set(d.rare || []);
+        const badgeCls = d.region === "vietnam" ? "vn" : (d.region === "thailand" ? "th" : "");
+        const rareChipCls = d.region === "vietnam" ? "rare-vn" : "rare";
+        return `
+          <article class="day-card" data-region="${d.region}">
+            <div class="day-header">
+              <div class="day-left">
+                <span class="day-num ${badgeCls}">יום ${d.day}</span>
+                <span class="day-date">${d.date}</span>
+                <h3 class="day-title">${d.title}</h3>
+              </div>
+              <button class="fav-btn ${isStarred ? 'starred' : ''}" onclick="toggleFav('${d.id}')">
+                ${isStarred ? '⭐ שמור כחובה' : '☆ סמן כחובה'}
+              </button>
+            </div>
+            <p class="day-summary">${d.summary}</p>
+            <div class="places-wrap">
+              ${d.places.map(p => `<span class="place-chip ${rareSet.has(p) ? rareChipCls : ''}">${p}</span>`).join("")}
+            </div>
+            <div class="transit-note">${d.transit}</div>
+          </article>
+        `;
+      }).join("");
+    }
+
+    function copyWhatsAppSummary() {
+      const text = [
+        "🇯🇵 *הטיול הגדול (אוגוסט–ספטמבר 2027) — 2 אופציות מלאות!* ✈️",
+        "",
+        "🗺️ *חלק א׳ משותף — 24 לילות ביפן (10.8–4.9):*",
+        "• טוקיו (6) → קיוטו + נארה (5) → אוסקה (3)",
+        "• דרום יפן הנדיר (10): הירושימה/מיאג׳ימה → פוקואוקה → הר הגעש אסו & קורוקאווה אונסן → קניון טאקצ׳יהו → קגושימה/סאקוראג׳ימה → האי יאקושימה (יער מונונוקי + מעיין חם בים!) → אוקינאווה או נגסאקי",
+        "",
+        "🇹🇭 *אופציה 1 — סיומת תאילנד (8 לילות • 10.8–12.9, או 17.8–12.9):*",
+        "• בנגקוק + איי המפרץ (קוסמוי/קופנגן/קו טאו — הכי יבש בספטמבר!)",
+        "• 100% טיסות ישירות (Multi-City אל על + ישיר מאוקינאווה): *₪4,790* (10.8) / *₪4,493* (17.8)!",
+        "",
+        "🇻🇳 *אופציה 2 — סיומת צפון וייטנאם (10 לילות • 10.8–14.9, או 17.8–14.9):*",
+        "• האנוי + קרוז Lan Ha/האלונג ביי + נין בין + הא ג׳יאנג לופ / סאפה (בדיוק בשיא טרסות האורז הזהובות!)",
+        "• 100% טיסות ישירות (אל על TLV→NRT + פוקואוקה→האנוי ישיר + ארקיע HAN→TLV ישיר): *₪6,868* (10.8) / *₪6,482* (17.8)!",
+        "",
+        "פתחו את הקובץ המצורף, תסתכלו על שתי האופציות ותצביעו תאילנד או וייטנאם! 👇"
+      ].join("\n");
+
+      navigator.clipboard.writeText(text).then(() => {
+        const toast = document.getElementById("toast");
+        toast.classList.add("show");
+        setTimeout(() => toast.classList.remove("show"), 3200);
+      }).catch(() => {
+        alert(text);
+      });
+    }
+
+    // Init
+    switchFlightCountry("thailand");
+    saveFavs();
+    renderItinerary();
+  </script>
+</body>
+</html>
